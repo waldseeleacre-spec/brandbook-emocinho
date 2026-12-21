@@ -4,14 +4,15 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brandbook · Método Emocinho · v0.1 (protótipo)</title>
+<title>Brandbook · Universo Emocinho · v0.2 (protótipo)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --noite:#0E1A33; --noite-2:#152649; --marinho:#173A70; --creme:#FFF4F2; --creme-2:#FBE9E4;
-  --rosa:#FC9B96; --coracao:#F26D6F; --dourado:#F7BE1F;
+  --noite:#0A1330; --noite-2:#131E47; --marinho:#173A70; --creme:#FFF4F2; --creme-2:#FBE9E4;
+  --rosa:#FC9B96; --coracao:#FF6B6B; --dourado:#F2C455;
+  --royal:#2B2F8F; --jaleco:#191D45; --ouro:#E8B04B; --ouro-brilho:#F6D57A; --ambar:#C98A2E; --marfim:#F3EBDD;
   --nevoa:#CDE7F0; --azul:#BDE0FE; --menta:#A8E6CF; --amarelo:#FFD6A5; --pessego:#FFC8A2; --coral:#FCA39F; --lilas:#BFA2DB; --terracota:#C4703F;
   --grafite:#2F2F2F; --cinza:#5E5E5E; --linha:#E9D9D4; --branco:#fff;
   --serif:"Instrument Serif",Georgia,serif; --texto:"Nunito",system-ui,sans-serif; --ludica:"Baloo 2","Nunito",sans-serif;
@@ -237,6 +238,37 @@ p+p{margin-top:10px}
 footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85rem}
 .toast{position:fixed;bottom:20px;right:20px;background:var(--marinho);color:#fff;padding:10px 16px;border-radius:12px;font-size:.85rem;opacity:0;transition:opacity .3s;z-index:50;pointer-events:none}
 .toast.on{opacity:1}
+/* v0.2 */
+.ouro-grad{background:linear-gradient(180deg,var(--ouro-brilho),var(--ouro) 55%,var(--ambar))}
+.pilula-ouro{display:inline-block;background:linear-gradient(180deg,var(--ouro-brilho),var(--ouro) 55%,var(--ambar));color:#1B1634;font:900 .7rem var(--texto);letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:6px 16px;box-shadow:0 0 0 1px var(--ambar) inset}
+.anel-ouro{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#1C2A6E,var(--noite) 75%);border:3px solid var(--ouro);box-shadow:0 0 0 1.5px var(--ambar),0 0 14px rgba(246,213,122,.45)}
+.anel-ouro svg{width:40px;height:40px}
+.ig-escura{background:var(--noite)!important}
+.ig-escura .ig-topo{color:#fff}
+.ig-escura .ig-bio .lk{color:#8DB8FF}
+.ig-escura .ig-dest figure{color:#fff}
+.ig-escura .ig-perfil .av{outline:2px solid var(--ouro);background:var(--royal)}
+.ig-escura .ig-dest{gap:8px;padding:10px}
+.ig-escura .ig-dest figure{width:44px;font-size:.5rem;line-height:1.1}
+.ig-escura .ig-dest .bola{width:44px;height:44px;border:2px solid var(--ouro);outline:0;background:radial-gradient(circle at 50% 30%,#1C2A6E,var(--noite) 75%);box-shadow:0 0 0 1px var(--ambar),0 0 6px rgba(246,213,122,.5)}
+.ig-escura .ig-dest svg{width:20px;height:20px}
+.post .pino{position:absolute;right:6%;top:5%;font-size:8px;z-index:2}
+.post .selo{display:inline-block;align-self:flex-start;background:linear-gradient(180deg,var(--ouro-brilho),var(--ouro) 55%,var(--ambar));color:#1B1634;font:900 5px var(--texto);letter-spacing:.12em;text-transform:uppercase;border-radius:99px;padding:2px 6px;position:relative;z-index:1}
+.bio{font-size:.92rem;line-height:1.55;background:var(--creme-2);border-radius:14px;padding:10px 14px}
+.fala{font-family:var(--ludica);font-weight:700;color:var(--marinho);background:var(--creme-2);border-radius:18px 18px 18px 4px;padding:10px 14px;margin:10px 0;font-size:.98rem;line-height:1.35}
+.grupo{margin-top:16px}.grupo h4{color:var(--marinho);margin-bottom:8px}
+.sws{display:flex;gap:12px;flex-wrap:wrap}
+.sw{width:112px;text-align:center}
+.sw i{display:block;height:66px;border-radius:16px;border:1px solid rgba(0,0,0,.06);box-shadow:inset 0 8px 12px rgba(255,255,255,.35)}
+.sw code{font-size:.76rem;cursor:pointer}
+.cenario{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.cenario figure{border-radius:18px;overflow:hidden;border:1px solid var(--linha);background:#fff}
+.cenario i{display:block;height:96px}
+.cenario figcaption{padding:8px 10px;font-size:.8rem;font-weight:800;color:var(--marinho);line-height:1.3}
+.cenario figcaption small{display:block;font-weight:600;color:var(--cinza)}
+.cenario code{font-size:.72rem;cursor:pointer}
+.ref-img{border-radius:22px;box-shadow:0 20px 40px rgba(14,26,51,.18)}
+@media (max-width:860px){.cenario{grid-template-columns:repeat(2,1fr)}}
 
 @media (max-width:1100px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.banco{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:860px){
@@ -252,7 +284,7 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
 <body>
 
 <nav class="lateral" aria-label="Capítulos">
-  <div class="marca"><img src="assets/personagem.png" alt=""><div><b>Brandbook</b><small>Método Emocinho</small></div></div>
+  <div class="marca"><img src="assets/emocinho-oficial-feliz.png" alt=""><div><b>Brandbook</b><small>Universo Emocinho</small></div></div>
   <ol id="indice">
     <li><a href="#essencia"><span>01</span>Essência</a></li>
     <li><a href="#arquitetura"><span>02</span>Arquitetura de marca</a></li>
@@ -287,19 +319,19 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
 <!-- CAPA -->
 <header class="capa" id="topo">
   <div>
-    <div class="sobre">Brandbook · versão 0.1 · protótipo para aprovação</div>
+    <div class="sobre">Brandbook · versão 0.2 · protótipo para aprovação</div>
     <h1>O cérebro da criança <em>ganhou voz.</em></h1>
-    <p class="lead" style="color:#B8C3DA">Manual de identidade do <b style="color:#fff">Método Emocinho</b>: tudo o que a marca é, como ela aparece e como fala, em cada canal.</p>
+    <p class="lead" style="color:#B8C3DA">Manual de identidade do <b style="color:#fff">Universo Emocinho</b>: tudo o que a marca é, como ela aparece e como fala, em cada canal.</p>
     <div class="meta">
-      <div><b>Aila Menezes</b>Fundadora · Psicanalista clínica</div>
-      <div><b>20/12/2026</b>Base: reunião com a dona</div>
+      <div><b>Aila Menezes</b>Pedagoga, Psicopedagoga, Psicanalista Clínica e Massoterapeuta</div>
+      <div><b>20/12/2026</b>Base: reunião e arquivos da Aila</div>
       <div><b>Aprovação</b>Aila + Elias</div>
     </div>
     <p class="nota" style="margin-top:26px;color:#93A0BC;max-width:620px">Como ler: <span class="tag ok">Decidido</span> foi dito pela Aila na reunião. <span class="tag prop">Proposta</span> é a nossa recomendação e espera aprovação. <span class="tag pend">Pendente</span> precisa de arquivo ou resposta. No fim de cada capítulo há um campo para aprovar ou pedir ajuste.</p>
   </div>
   <div class="heroi">
     <span class="brilho" style="left:8%;top:12%">✦</span><span class="brilho" style="right:10%;top:4%;animation-delay:1s">✦</span><span class="brilho" style="right:2%;bottom:24%;animation-delay:2s">✦</span>
-    <img src="assets/personagem.png" alt="Emocinho, o personagem do Método Emocinho">
+    <img src="assets/emocinho-oficial-feliz.png" alt="Emocinho feliz, o símbolo oficial" style="max-width:340px">
   </div>
 </header>
 
@@ -349,19 +381,29 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
 <!-- 02 ARQUITETURA -->
 <section class="cap escuro" id="arquitetura" data-cap="02 Arquitetura de marca">
   <div class="num">02 · Arquitetura de marca</div>
-  <h2>Um universo, uma assinatura.</h2>
-  <p class="lead">Tudo nasce do <b>Método Emocinho</b>. As linhas e os produtos levam a marca-mãe, para que quem conhece um produto reconheça todos os outros.</p>
-  <div class="grade g3" style="margin-top:30px">
-    <div class="card" style="grid-column:1/-1;text-align:center;padding:30px">
-      <span class="tag ok">Decidido</span>
-      <div style="display:flex;align-items:center;justify-content:center;gap:16px;margin:14px 0 6px"><img src="assets/personagem.png" style="height:80px" alt=""><img src="assets/logo-emocinho-site-branco.png" style="height:44px" alt="Emocinho"></div>
-      <h4 style="font-size:1.2rem">MÉTODO EMOCINHO: a marca-mãe</h4>
-      <p class="nota">O rosto é a Aila Menezes, psicanalista clínica. O símbolo é o personagem Emocinho.</p>
+  <h2>Um universo, um método.</h2>
+  <p class="lead">A marca-mãe é o <b>Universo Emocinho</b>: tudo o que leva o personagem, do perfil aos livros, às músicas e aos kits. Dentro dele está o <b>Método Emocinho</b>, a metodologia que a Aila ensina nos cursos, na formação e nas escolas e clínicas. <span class="tag ok">Decidido</span></p>
+  <div class="grade g2" style="margin-top:30px">
+    <div class="card" style="text-align:center;padding:30px">
+      <span class="tag ok">Marca-mãe</span>
+      <div style="display:flex;align-items:center;justify-content:center;gap:16px;margin:14px 0 6px"><img src="assets/emocinho-oficial-feliz.png" style="height:100px" alt=""><img src="assets/logo-nome-emocinho-branco.png" style="height:44px" alt="EMOCINHO"></div>
+      <h4 style="font-size:1.2rem">UNIVERSO EMOCINHO</h4>
+      <p class="nota">O perfil, os livros, as temporadas, as músicas, a massagem guiada, os kits e os produtos. O rosto é a Aila Menezes. O símbolo é o Emocinho feliz.</p>
     </div>
-    <div class="card"><h4>Coleção editorial <span class="tag ok">Existe</span></h4><p><b>“Sinta o Coração com Emocinho”</b>: os livros infantis. Livro 1: <i>Mistério da Ansiedade</i>. Depois: <i>Vulcão da Calma</i> e <i>Peso da Mentira</i>.</p><img src="assets/logo-colecao-sinta-o-coracao.png" alt="Logo Sinta o Coração com" style="margin-top:14px;max-height:60px"></div>
-    <div class="card"><h4>Cursos e formação <span class="tag ok">Decidido</span></h4><p><b>Raio-X da Ansiedade</b>: o curso para os pais. Depois: a formação para professores e terapeutas e a mentoria.</p><p class="nota">Padrão de nome: “[Nome] · um treinamento Método Emocinho”.</p></div>
+    <div class="card" style="text-align:center;padding:30px">
+      <span class="tag ok">A metodologia</span>
+      <div style="margin:22px 0 10px"><span class="lock-metodo" style="color:var(--dourado)">Método</span><img src="assets/logo-nome-emocinho-branco.png" style="height:40px;margin:6px auto 0" alt="EMOCINHO"></div>
+      <h4 style="font-size:1.2rem">MÉTODO EMOCINHO</h4>
+      <p class="nota">O curso Raio-X da Ansiedade, a formação para professores e terapeutas, a mentoria e o uso em escolas e clínicas. Padrão de nome: “[Nome] · um treinamento Método Emocinho”.</p>
+    </div>
+  </div>
+  <div class="grade g3" style="margin-top:18px">
+    <div class="card"><h4>Coleção de livros <span class="tag ok">Existe</span></h4><p><b>“Sinta o Coração com Emocinho”</b>. Livro 1: <i>O Mistério da Ansiedade</i>. Depois: <i>O Vulcão da Calma</i> e <i>O Peso da Mentira</i>.</p><img src="assets/logo-colecao-sinta-o-coracao.png" alt="Logo Sinta o Coração com" style="margin-top:14px;max-height:56px"></div>
+    <div class="card"><h4>Temporadas <span class="tag ok">Referência da Aila</span></h4><p>Séries de conteúdo, uma emoção por temporada: <b>O Mistério da Ansiedade</b> e <b>Raiva · O Vulcão da Calma</b>.</p><p class="nota"><span class="tag pend">Pendente</span> As duas artes dizem “Temporada 1”. Sugestão: a Ansiedade é a 1, porque é o Livro 1, e a Raiva é a 2.</p></div>
+    <div class="card"><h4>Linhas do perfil <span class="tag ok">Referência da Aila</span></h4><p>Cérebro em Foco, Missão Emocinho, Temporadas, Livros, Cursos, Massagem Guiada, Músicas e Kits e Produtos. São os destaques do Instagram (capítulo 10).</p></div>
     <div class="card"><h4>Ferramentas <span class="tag prop">Proposta</span></h4><p>Medidor das Emoções, os 12 Jogos Terapêuticos, os kits imprimíveis e a pelúcia.</p><p class="nota">Padrão: “[Nome] do Emocinho”. Ex.: “Medidor das Emoções do Emocinho”.</p></div>
-    <div class="card" style="grid-column:1/-1"><h4>Método SER e Método MBI (Mentes Blindadas Infantis) <span class="tag pend">Pendente</span></h4><p>A Aila citou os dois na reunião. <b>A recomendação:</b> que eles entrem como linhas <i>dentro</i> do Universo Emocinho (“Método SER · por Aila Menezes, criadora do Método Emocinho”), e não como marcas soltas. Assim a autoridade construída não se divide. A Aila precisa confirmar.</p></div>
+    <div class="card"><h4>Cada nome no seu lugar</h4><p>“Programa Emocinho”, que aparece no mockup do perfil, não é usado. O curso e a formação são sempre “Método Emocinho”, nunca “Universo”.</p></div>
+    <div class="card"><h4>Método SER e Método MBI <span class="tag pend">Pendente</span></h4><p>A recomendação é que entrem como linhas <i>dentro</i> do Universo Emocinho (“Método SER · por Aila Menezes”), e não como marcas soltas. A Aila precisa confirmar.</p></div>
   </div>
   <div class="feedback" data-fb="02"></div>
 </section>
@@ -369,60 +411,69 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
 <!-- 03 LOGO -->
 <section class="cap" id="logo" data-cap="03 Logo">
   <div class="num">03 · Logo</div>
-  <h2>O logo é o próprio Emocinho.</h2>
-  <p class="lead">A Aila decidiu que <b>o personagem é o logo</b> <span class="tag ok">Decidido</span>. O personagem fica exatamente como está. O logo junta três peças que já existem: o <b>símbolo</b> (o personagem), o <b>logotipo</b> “EMOCINHO” azul-marinho com o coração (o do site) e a palavra <b>MÉTODO</b>, com a assinatura por baixo.</p>
+  <h2>O logo é o Emocinho feliz.</h2>
+  <p class="lead">O logo oficial junta o <b>Emocinho feliz</b> (a frente da folha-modelo do André) e o nome <b>EMOCINHO</b> na letra pincelada que a Aila enviou <span class="tag ok">Decidido</span>. O personagem fica exatamente como está. A assinatura “O cérebro da criança ganhou voz.” vai por baixo quando houver espaço.</p>
 
-  <h3>Assinatura principal (horizontal) <span class="tag prop">Proposta de montagem</span></h3>
+  <h3>Assinatura principal (horizontal)</h3>
   <div class="logo-palco l-creme">
-    <span class="rot">Versão principal · fundo creme</span>
+    <span class="rot">Versão principal · fundo claro · nome em azul</span>
     <div class="lock-h">
-      <img class="simb" src="assets/personagem.png" alt="Símbolo Emocinho">
+      <img class="simb" src="assets/emocinho-oficial-feliz.png" alt="Emocinho feliz, símbolo oficial" style="height:140px">
       <div class="txt">
-        <span class="lock-metodo">Método</span>
-        <img class="logotipo" src="assets/logo-emocinho-site-marinho.png" alt="EMOCINHO">
+        <img class="logotipo" src="assets/logo-nome-emocinho-marinho.png" alt="EMOCINHO" style="height:64px">
         <span class="lock-assin">O cérebro da criança ganhou voz.</span>
       </div>
     </div>
   </div>
 
+  <h3>A cor do nome <span class="tag ok">Decidido</span></h3>
+  <p class="nota" style="margin-bottom:12px">No fundo claro, o nome é sempre <b>azul</b> (Marinho Emocinho). No fundo escuro, o nome pode ter <b>cores variadas</b>, desde que a cor esteja na paleta oficial (capítulo 04).</p>
+  <div class="grade g3">
+    <div class="logo-palco l-creme" style="min-height:160px"><span class="rot">Fundo claro · sempre azul</span><img src="assets/logo-nome-emocinho-marinho.png" alt="" style="height:50px"></div>
+    <div class="logo-palco l-noite" style="min-height:160px"><span class="rot">Escuro · branco</span><img src="assets/logo-nome-emocinho-branco.png" alt="" style="height:50px"></div>
+    <div class="logo-palco l-noite" style="min-height:160px"><span class="rot">Escuro · amarelo-ouro</span><img src="assets/logo-nome-emocinho-ouro.png" alt="" style="height:50px"></div>
+    <div class="logo-palco l-noite" style="min-height:160px"><span class="rot">Escuro · rosa</span><img src="assets/logo-nome-emocinho-rosa.png" alt="" style="height:50px"></div>
+    <div class="logo-palco l-noite" style="min-height:160px"><span class="rot">Escuro · azul-claro</span><img src="assets/logo-nome-emocinho-azul-claro.png" alt="" style="height:50px"></div>
+    <div class="logo-palco l-noite" style="min-height:160px"><span class="rot">Escuro · coral</span><img src="assets/logo-nome-emocinho-coral.png" alt="" style="height:50px"></div>
+  </div>
+
   <h3>Versões</h3>
   <div class="grade g2">
     <div class="logo-palco l-noite"><span class="rot">Negativa · fundo Azul-Noite</span>
-      <div class="lock-h"><img class="simb" src="assets/personagem.png" alt=""><div class="txt"><span class="lock-metodo">Método</span><img class="logotipo" src="assets/logo-emocinho-site-branco.png" alt="EMOCINHO"><span class="lock-assin">O cérebro da criança ganhou voz.</span></div></div>
+      <div class="lock-h"><img class="simb" src="assets/emocinho-oficial-feliz.png" alt=""><div class="txt"><img class="logotipo" src="assets/logo-nome-emocinho-ouro.png" alt="EMOCINHO"><span class="lock-assin">O cérebro da criança ganhou voz.</span></div></div>
     </div>
     <div class="logo-palco l-branco"><span class="rot">Vertical · para espaços quadrados</span>
-      <div class="lock-v"><img class="simb" src="assets/personagem.png" alt=""><span class="lock-metodo">Método</span><img class="logotipo" src="assets/logo-emocinho-site-marinho.png" alt="EMOCINHO"></div>
+      <div class="lock-v"><img class="simb" src="assets/emocinho-oficial-feliz.png" alt=""><img class="logotipo" src="assets/logo-nome-emocinho-marinho.png" alt="EMOCINHO"></div>
     </div>
-    <div class="logo-palco l-creme"><span class="rot">Logotipo sozinho · rodapés, faixas, marca-d’água</span>
-      <img src="assets/logo-emocinho-site-marinho.png" alt="EMOCINHO" style="height:70px">
+    <div class="logo-palco l-creme"><span class="rot">Assinatura do Método · cursos e formação</span>
+      <div class="lock-h"><img class="simb" src="assets/emocinho-oficial-feliz.png" alt="" style="height:100px"><div class="txt"><span class="lock-metodo">Método</span><img class="logotipo" src="assets/logo-nome-emocinho-marinho.png" alt="EMOCINHO" style="height:48px"></div></div>
     </div>
-    <div class="logo-palco l-creme" style="gap:24px;grid-auto-flow:column"><span class="rot">Símbolo sozinho · avatar e ícone de app</span>
-      <div class="avatar" style="background:var(--creme-2)"><img src="assets/personagem.png" alt=""></div>
-      <div class="avatar" style="background:var(--noite)"><img src="assets/personagem.png" alt=""></div>
-      <div class="avatar" style="background:var(--menta);width:90px;height:90px"><img src="assets/personagem.png" alt=""></div>
+    <div class="logo-palco l-creme" style="gap:24px;grid-auto-flow:column"><span class="rot">Símbolo sozinho · avatar e ícone</span>
+      <div class="avatar" style="background:var(--creme-2)"><img src="assets/emocinho-oficial-feliz.png" alt=""></div>
+      <div class="avatar" style="background:var(--noite)"><img src="assets/emocinho-oficial-feliz.png" alt=""></div>
+      <div class="avatar" style="background:var(--royal);width:90px;height:90px"><img src="assets/emocinho-oficial-feliz.png" alt=""></div>
     </div>
   </div>
 
-  <h3>Assinatura editorial dos livros <span class="tag ok">Existe</span></h3>
+  <h3>Coleção de livros <span class="tag ok">Existe</span></h3>
   <div class="grade g2">
-    <div class="logo-palco l-noite"><span class="rot">Somente em capas e materiais da coleção</span>
-      <div style="text-align:center"><img src="assets/logo-colecao-sinta-o-coracao.png" alt="Sinta o Coração com" style="height:80px;margin:auto"><img src="assets/logo-emocinho-wordmark-branco.png" alt="EMOCINHO (letra pincelada)" style="height:62px;margin:8px auto 0"></div>
+    <div class="logo-palco l-noite"><span class="rot">Capas e materiais da coleção</span>
+      <div style="text-align:center"><img src="assets/logo-colecao-sinta-o-coracao.png" alt="Sinta o Coração com" style="height:80px;margin:auto"><img src="assets/logo-nome-emocinho-branco.png" alt="EMOCINHO" style="height:58px;margin:8px auto 0"></div>
     </div>
-    <div class="card"><h4>Quando usar cada logo</h4>
+    <div class="card"><h4>Uma letra só</h4>
       <ul>
-        <li><b>Logotipo azul com coração (site):</b> a marca institucional. Vai no Instagram, no site, nos cursos, na formação, nos documentos, na assinatura de e-mail e nos produtos.</li>
-        <li><b>Letra pincelada (livros):</b> a marca editorial. Vai só nas capas da coleção “Sinta o Coração com Emocinho” e nos materiais dos livros. Já está impressa nos 3 livros e continua igual.</li>
-        <li>As duas <b>nunca</b> aparecem juntas na mesma peça.</li>
+        <li>O nome EMOCINHO usa <b>a mesma letra pincelada</b> no logo, nos livros e em todos os canais.</li>
+        <li>Nos livros, o nome vem com “Sinta o Coração com” por cima, como já está impresso.</li>
+        <li>O logotipo antigo do site (azul, com coração no “i”) <b>sai de uso</b>.</li>
       </ul>
-      <p class="nota" style="margin-top:10px">Recortadas de: <code>og-image.png</code> (site) e <code>livro 01/Emocinho e a Ansiedade completo.pdf</code> (páginas 3 e 28).</p>
     </div>
   </div>
 
   <h3>Área de proteção e tamanho mínimo <span class="tag prop">Proposta</span></h3>
   <div class="grade g2">
-    <div class="logo-palco l-branco"><div class="protecao"><div class="lock-h"><img class="simb" src="assets/personagem.png" alt="" style="height:90px"><div class="txt"><span class="lock-metodo">Método</span><img class="logotipo" src="assets/logo-emocinho-site-marinho.png" alt="" style="height:42px"></div></div></div></div>
+    <div class="logo-palco l-branco"><div class="protecao"><div class="lock-h"><img class="simb" src="assets/emocinho-oficial-feliz.png" alt="" style="height:90px"><div class="txt"><img class="logotipo" src="assets/logo-nome-emocinho-marinho.png" alt="" style="height:42px"></div></div></div></div>
     <div class="card"><ul>
-      <li><b>Respiro:</b> em volta do logo, deixe um espaço livre do tamanho da altura da letra “E” do logotipo (o <b>x</b> na figura). Nada entra nesse espaço.</li>
+      <li><b>Respiro:</b> em volta do logo, deixe um espaço livre do tamanho da altura da letra “E” do nome (o <b>x</b> na figura). Nada entra nesse espaço.</li>
       <li><b>Mínimo digital:</b> versão horizontal com 160 px de largura e símbolo sozinho com 32 px.</li>
       <li><b>Mínimo impresso:</b> versão horizontal com 35 mm e símbolo com 10 mm.</li>
       <li>Abaixo do mínimo, use só o símbolo e tire a assinatura “O cérebro da criança ganhou voz.”</li>
@@ -431,54 +482,67 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
 
   <h3>Fundos permitidos</h3>
   <div class="grade g4">
-    <div class="logo-palco l-creme" style="min-height:150px"><img src="assets/logo-emocinho-site-marinho.png" alt="" style="height:38px"></div>
-    <div class="logo-palco l-noite" style="min-height:150px"><img src="assets/logo-emocinho-site-branco.png" alt="" style="height:38px"></div>
-    <div class="logo-palco l-marinho" style="min-height:150px"><img src="assets/logo-emocinho-site-branco.png" alt="" style="height:38px"></div>
-    <div class="logo-palco l-menta" style="min-height:150px"><img src="assets/logo-emocinho-site-marinho.png" alt="" style="height:38px"></div>
+    <div class="logo-palco l-creme" style="min-height:150px"><img src="assets/logo-nome-emocinho-marinho.png" alt="" style="height:40px"></div>
+    <div class="logo-palco l-noite" style="min-height:150px"><img src="assets/logo-nome-emocinho-branco.png" alt="" style="height:40px"></div>
+    <div class="logo-palco" style="min-height:150px;background:var(--royal)"><img src="assets/logo-nome-emocinho-ouro.png" alt="" style="height:40px"></div>
+    <div class="logo-palco l-menta" style="min-height:150px"><img src="assets/logo-nome-emocinho-marinho.png" alt="" style="height:40px"></div>
   </div>
 
   <h3>Usos proibidos</h3>
   <div class="grade g4">
-    <figure class="nao"><img src="assets/logo-emocinho-site-marinho.png" alt="" style="height:40px;transform:scaleX(1.6)"><figcaption>Não esticar nem achatar</figcaption></figure>
-    <figure class="nao"><img src="assets/logo-emocinho-site-marinho.png" alt="" style="height:40px;filter:hue-rotate(120deg) saturate(3)"><figcaption>Não trocar as cores</figcaption></figure>
-    <figure class="nao" style="background:url(assets/cena-quarto-livro1.jpg) center/cover"><img src="assets/logo-emocinho-site-marinho.png" alt="" style="height:40px"><figcaption>Não usar sobre fundo poluído</figcaption></figure>
+    <figure class="nao"><img src="assets/logo-nome-emocinho-marinho.png" alt="" style="height:40px;transform:scaleX(1.6)"><figcaption>Não esticar nem achatar</figcaption></figure>
+    <figure class="nao"><img src="assets/logo-nome-emocinho-marinho.png" alt="" style="height:40px;filter:hue-rotate(120deg) saturate(3)"><figcaption>Não usar cor fora da paleta</figcaption></figure>
+    <figure class="nao" style="background:url(assets/cena-quarto-livro1.jpg) center/cover"><img src="assets/logo-nome-emocinho-marinho.png" alt="" style="height:40px"><figcaption>Não usar sobre fundo poluído</figcaption></figure>
     <figure class="nao"><span style="font:800 2.2rem var(--ludica);color:var(--marinho)">Emocinho</span><figcaption>Não redigitar com outra fonte</figcaption></figure>
-    <figure class="nao"><img src="assets/personagem.png" alt="" style="height:110px;filter:hue-rotate(200deg)"><figcaption>Não recolorir o personagem</figcaption></figure>
-    <figure class="nao"><img src="assets/logo-emocinho-site-marinho.png" alt="" style="height:40px;transform:rotate(-18deg)"><figcaption>Não girar</figcaption></figure>
-    <figure class="nao"><img src="assets/logo-emocinho-site-marinho.png" alt="" style="height:40px;filter:drop-shadow(6px 6px 0 #F7BE1F)"><figcaption>Não pôr sombra ou contorno</figcaption></figure>
-    <figure class="nao"><div style="display:flex;gap:8px;align-items:center"><img src="assets/logo-emocinho-site-marinho.png" alt="" style="height:30px"><img src="assets/logo-emocinho-wordmark-branco.png" alt="" style="height:30px;filter:invert(1)"></div><figcaption>Não misturar os dois logos</figcaption></figure>
+    <figure class="nao"><img src="assets/emocinho-oficial-feliz.png" alt="" style="height:110px;filter:hue-rotate(200deg)"><figcaption>Não recolorir o personagem</figcaption></figure>
+    <figure class="nao"><img src="assets/logo-nome-emocinho-marinho.png" alt="" style="height:40px;transform:rotate(-18deg)"><figcaption>Não girar</figcaption></figure>
+    <figure class="nao"><img src="assets/logo-nome-emocinho-marinho.png" alt="" style="height:40px;filter:drop-shadow(6px 6px 0 #F2C455)"><figcaption>Não pôr sombra ou contorno</figcaption></figure>
+    <figure class="nao" style="background:var(--creme)"><img src="assets/logo-nome-emocinho-rosa.png" alt="" style="height:40px"><figcaption>Não usar nome claro em fundo claro</figcaption></figure>
   </div>
-  <p class="nota" style="margin-top:16px"><span class="tag pend">Pendente</span> O logotipo foi recortado de uma imagem de 1200 px. Para gráfica, bordado da pelúcia e placas, é preciso <b>redesenhá-lo em vetor</b> (SVG/AI) mantendo exatamente o mesmo desenho.</p>
+  <p class="nota" style="margin-top:16px"><span class="tag pend">Pendente</span> O Emocinho feliz veio de uma folha-modelo pequena (390 px de altura) e o nome, de uma imagem de 1206 px. Servem para tela. Para gráfica, bordado e pelúcia, é preciso o <b>arquivo original do André</b> e o nome <b>redesenhado em vetor</b> (SVG/AI) com a fonte Ever Loose.</p>
   <div class="feedback" data-fb="03"></div>
 </section>
 
 <!-- 04 CORES -->
 <section class="cap" id="cores" data-cap="04 Cores">
   <div class="num">04 · Cores</div>
-  <h2>Dia e Noite: as duas identidades, juntas.</h2>
-  <p class="lead">A Aila pediu uma <b>mistura das duas identidades antigas com algo bem elegante</b> <span class="tag ok">Decidido</span>. A proposta é um sistema com <b>dois modos</b>. O <b>Modo Dia</b> (creme, claro, acolhedor) vem da antiga página de vendas e fala com as famílias. O <b>Modo Noite</b> (Azul-Noite, elegante, premium) vem do site antigo e dos livros, e serve para o curso, os profissionais e os lançamentos. As cores são as que a Aila escolheu, todas tiradas do material que já existe. <span class="tag prop">Proposta</span></p>
+  <h2>A paleta oficial, do dia à noite.</h2>
+  <p class="lead">A base é a <b>paleta oficial que a Aila enviou</b>, com tons quentes, frios, de destaque e neutros <span class="tag ok">Decidido</span>. Junto com ela entram as <b>cores novas</b> que a Aila pediu: o azul-noite do perfil, o azul royal da cortina, o azul-marinho do jaleco e o amarelo-ouro dos destaques <span class="tag ok">Decidido</span>. Os códigos dessas cores novas foram medidos nas imagens de referência <span class="tag prop">Proposta</span>.</p>
 
-  <h3>Cores principais</h3>
+  <h3>Cores da marca</h3>
   <div class="grade g4" id="cores-principais"></div>
 
-  <h3>Cores das emoções (escala do Medidor)</h3>
-  <p class="nota">São as mesmas cores da escala do Medidor das Emoções da página antiga, mantidas como estavam. Servem para fundos de cards, capas de destaques e para identificar os temas. Não são para texto.</p>
-  <div class="medidor" id="medidor"></div>
-  <div class="grade g4" id="cores-apoio" style="margin-top:18px"></div>
-
-  <h3>Proporções</h3>
-  <div class="grade g2">
-    <div><b style="color:var(--marinho)">Modo Dia</b>: posts para pais, site, WhatsApp
-      <div class="proporcao"><div style="flex:60;background:var(--creme);border:1px solid var(--linha)">Creme 60</div><div style="flex:20;background:var(--marinho);color:#fff">Marinho 20</div><div style="flex:12;background:var(--rosa)">Rosa 12</div><div style="flex:8;background:var(--menta)">8</div></div>
+  <h3>Amarelo-ouro: brilho, ouro e âmbar</h3>
+  <div class="grade g2" style="align-items:center">
+    <div class="logo-palco l-noite" style="min-height:200px;grid-auto-flow:column;gap:22px">
+      <div class="anel-ouro"><svg viewBox="0 0 24 24" fill="none" stroke="#F6D57A" stroke-width="1.8"><path d="M4 6h7a2 2 0 012 2v12a2 2 0 00-2-2H4zM20 6h-7a2 2 0 00-2 2v12a2 2 0 012-2h7z"/></svg></div>
+      <div class="anel-ouro"><svg viewBox="0 0 24 24" fill="none" stroke="#F6D57A" stroke-width="1.8"><path d="M2 9l10-4 10 4-10 4z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></div>
+      <span class="pilula-ouro">Temporada 01</span>
     </div>
-    <div><b style="color:var(--marinho)">Modo Noite</b>: curso, profissionais, YouTube, lançamentos
-      <div class="proporcao"><div style="flex:60;background:var(--noite);color:#fff">Azul-Noite 60</div><div style="flex:22;background:var(--creme)">Creme 22</div><div style="flex:13;background:var(--rosa)">Rosa 13</div><div style="flex:5;background:var(--dourado)">5</div></div>
+    <div class="card"><p>O amarelo-ouro aparece nos <b>ícones dos destaques</b> e nas <b>faixas dos episódios</b> <span class="tag ok">Decidido</span>. Ele tem três tons: o <b>brilho dourado</b> em cima, o <b>ouro</b> no meio e um toque de <b>âmbar</b> nas bordas.</p><p class="nota" style="margin-top:8px">Gradiente, de cima para baixo: <code data-copia="#F6D57A">#F6D57A</code> → <code data-copia="#E8B04B">#E8B04B</code> → <code data-copia="#C98A2E">#C98A2E</code>.</p></div>
+  </div>
+
+  <h3>Paleta oficial da Aila <span class="tag ok">Decidido</span></h3>
+  <div id="paleta-oficial"></div>
+  <p class="nota" style="margin-top:12px"><span class="tag pend">Conferir</span> Na imagem da paleta, o código <code>#FF9F1C</code> aparece duas vezes nos tons de destaque, e <code>#BDE0FE</code> e <code>#BDE0F9</code> são quase iguais. Falta saber se havia outra cor no lugar de uma delas.</p>
+
+  <h3>Cores das emoções (escala do Medidor)</h3>
+  <p class="nota">As seis cores da escala do Medidor das Emoções já estão dentro da paleta oficial. Servem para fundos de cards e para identificar os temas. Não são para texto.</p>
+  <div class="medidor" id="medidor"></div>
+
+  <h3>Proporções <span class="tag prop">Proposta</span></h3>
+  <div class="grade g2">
+    <div><b style="color:var(--marinho)">Modo Noite</b>: Instagram, YouTube, curso e lançamentos
+      <div class="proporcao"><div style="flex:60;background:var(--noite);color:#fff">Azul-Noite 60</div><div style="flex:18;background:var(--royal);color:#fff">Royal 18</div><div style="flex:12;background:var(--rosa)">Rosa 12</div><div style="flex:10" class="ouro-grad">Ouro 10</div></div>
+    </div>
+    <div><b style="color:var(--marinho)">Modo Dia</b>: site, materiais para os pais e WhatsApp
+      <div class="proporcao"><div style="flex:60;background:var(--creme);border:1px solid var(--linha)">Creme 60</div><div style="flex:20;background:var(--marinho);color:#fff">Marinho 20</div><div style="flex:12;background:var(--rosa)">Rosa 12</div><div style="flex:8;background:var(--menta)">8</div></div>
     </div>
   </div>
   <div class="card" style="margin-top:18px"><h4>Regras de contraste</h4><ul>
-    <li>Texto corrido: sempre <b>Marinho sobre Creme/Branco</b> ou <b>Creme/Branco sobre Azul-Noite/Marinho</b>.</li>
-    <li>Rosa, Dourado e as cores das emoções <b>não</b> vão em texto pequeno sobre fundo claro, porque não dão leitura.</li>
-    <li>Dourado é detalhe: um brilho, um traço, um selo. No máximo 5% da peça.</li>
+    <li>Texto corrido: sempre <b>Marinho sobre Creme ou Branco</b>, ou <b>Branco sobre Azul-Noite, Royal ou Marinho</b>.</li>
+    <li>Os tons pastel (quentes e frios) <b>não</b> vão em texto pequeno sobre fundo claro, porque não dão leitura.</li>
+    <li>O amarelo-ouro é detalhe: ícones, faixas, selos e brilhos. No máximo 10% da peça.</li>
   </ul><p class="nota" style="margin-top:8px">Clique em qualquer código de cor para copiar.</p></div>
   <div class="feedback" data-fb="04"></div>
 </section>
@@ -492,7 +556,7 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
     <div class="tipo-linha"><div class="rot"><b>Instrument Serif</b><span>Títulos e frases de impacto · regular e itálico</span></div><div style="font-family:var(--serif);font-size:3rem;line-height:1.05;color:var(--marinho)">A criança não nasce sabendo <i style="color:var(--coracao)">lidar com emoções.</i></div></div>
     <div class="tipo-linha"><div class="rot"><b>Nunito</b><span>Texto, legendas, botões · 400, 700, 800</span></div><div style="font-size:1.1rem;max-width:680px">Quando a raiva chega, a parte do cérebro que pensa “desliga” por alguns segundos. É por isso que conversar no meio da crise não funciona: primeiro a gente acolhe, depois a gente conversa.</div></div>
     <div class="tipo-linha"><div class="rot"><b>Baloo 2</b><span>Toques lúdicos: números, selos, fala do Emocinho · 700/800</span></div><div style="font-family:var(--ludica);font-weight:800;font-size:2rem;color:var(--coracao)">1, 2, 3… respira! <span style="color:var(--marinho);font-size:1.2rem">— Emocinho</span></div></div>
-    <div class="tipo-linha"><div class="rot"><b>Ever Loose + Dubai</b><span>Somente nos livros (capa e miolo). Fontes do ilustrador.</span></div><div><img src="assets/logo-emocinho-wordmark-branco.png" alt="" style="height:44px;filter:invert(14%) sepia(60%) saturate(1800%) hue-rotate(200deg)"></div></div>
+    <div class="tipo-linha"><div class="rot"><b>Ever Loose</b><span>A letra do nome EMOCINHO <span class="tag ok">Decidido</span>. Só no logotipo, nunca em texto corrido. A Dubai fica só no miolo dos livros.</span></div><div><img src="assets/logo-nome-emocinho-marinho.png" alt="EMOCINHO" style="height:52px"></div></div>
   </div>
   <h3>Hierarquia</h3>
   <div class="card spec"><table>
@@ -511,52 +575,77 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
 <section class="cap" id="personagem" data-cap="06 Personagem">
   <div class="num">06 · Personagem</div>
   <h2>O Emocinho não acusa a criança. Ele traduz a criança.</h2>
-  <div class="grade g2" style="align-items:center;margin-top:20px">
-    <div>
-      <p class="lead">O Emocinho é o personagem central do método e representa <b>o cérebro emocional da criança</b>. É o mediador entre o que a criança sente e o que ela ainda não consegue explicar. Ele dá nome ao que parecia só birra, choro, grito ou silêncio. <span class="tag ok">Decidido</span></p>
-      <div class="grade g2" style="margin-top:18px">
-        <div class="card"><h4>Para a criança</h4>Um amigo, um “terapeutinha”.</div>
-        <div class="card"><h4>Para a família</h4>Uma ponte de conversa.</div>
-        <div class="card"><h4>Para a escola</h4>Uma ferramenta pedagógica.</div>
-        <div class="card"><h4>Para o terapeuta</h4>Uma ferramenta de trabalho.</div>
-      </div>
-    </div>
-    <div class="crop" style="aspect-ratio:1;background-image:url(assets/abertura-livro1.jpg);background-position:center 70%"></div>
+  <p class="lead">O Emocinho é o personagem central e representa <b>o cérebro da criança</b>. Ele é o mediador entre o que a criança sente e o que ela ainda não consegue explicar. Dá nome ao que parecia só birra, choro, grito ou silêncio. <span class="tag ok">Decidido</span></p>
+
+  <h3>A folha-modelo oficial <span class="tag ok">Decidido</span></h3>
+  <div class="card" style="padding:0;overflow:hidden;background:#6F7779"><img src="assets/folha-modelo-andre.jpg" alt="Folha-modelo do Emocinho em quatro vistas: frente, costas e dois perfis" style="width:100%"></div>
+  <p class="nota" style="margin-top:8px">Frente, costas e os dois perfis, desenhados pelo André Alves. <b>A frente é o logo oficial.</b> É a referência para a animação, a pelúcia e qualquer arte nova.</p>
+
+  <div class="grade g4" style="margin-top:18px">
+    <div class="card"><h4>Para a criança</h4>Um amigo, um “terapeutinha”.</div>
+    <div class="card"><h4>Para a família</h4>Uma ponte de conversa.</div>
+    <div class="card"><h4>Para a escola</h4>Uma ferramenta pedagógica.</div>
+    <div class="card"><h4>Para o terapeuta</h4>Uma ferramenta de trabalho.</div>
   </div>
 
   <h3>As regras do personagem <span class="tag ok">Fica exatamente igual</span></h3>
   <div class="grade g3">
     <div class="card"><h4>Nunca muda</h4><ul><li>Cérebro rosa</li><li>Óculos pretos retangulares</li><li>Capelo azul-escuro com borla dourada</li><li>Luvas brancas</li><li>Tênis brancos com detalhe azul e vermelho</li></ul></div>
-    <div class="card"><h4>Pode mudar</h4><ul><li>A expressão do rosto, conforme a emoção</li><li>A pose</li><li>O brilho e a cena em volta</li></ul></div>
-    <div class="card"><h4>Nunca fazer</h4><ul><li>Bravo <i>com</i> a criança: ele sente as emoções, mas nunca acusa</li><li>Trocar as cores, tirar os óculos ou tirar o capelo</li><li>Criar expressões fora do banco oficial sem aprovação</li></ul></div>
+    <div class="card"><h4>Pode mudar</h4><ul><li>A expressão do rosto, conforme a emoção</li><li>A pose e os objetos (livro, relógio, capa de herói…)</li><li>O brilho e a cena em volta</li></ul></div>
+    <div class="card"><h4>Nunca fazer</h4><ul><li>Bravo <i>com</i> a criança: ele sente as emoções, mas nunca acusa</li><li>Trocar as cores, tirar os óculos ou tirar o capelo</li><li>Usar versões feitas por IA com outro rosto ou outro corpo</li></ul></div>
+  </div>
+
+  <h3>A voz do Emocinho <span class="tag ok">Decidido</span></h3>
+  <div class="grade g2">
+    <div class="card"><p>O Emocinho <b>fala nas animações</b>. Ele fala <b>como se fosse o próprio cérebro da criança</b>, contando o que ela sente e ainda tem dificuldade de colocar em palavras.</p>
+      <ul style="margin-top:10px"><li>Fala em primeira pessoa: “eu sinto”, “eu fico”, “eu ainda não sei explicar”.</li><li>Diz o nome da emoção e o que ela faz no corpo.</li><li>Usa frases curtas, que a criança entende.</li><li>Nunca culpa a criança nem os pais.</li><li>Termina mostrando um caminho: respirar, pedir ajuda, um abraço.</li></ul></div>
+    <div class="card"><h4>Exemplos de fala <span class="tag prop">Proposta</span></h4>
+      <p class="fala">“Quando falam que amanhã tem aula, eu começo a imaginar um monte de coisa: e se ninguém brincar comigo? Aí a barriga fica gelada.”</p>
+      <p class="fala">“Quando a raiva chega, parece que um vulcão acorda aqui dentro. Eu ainda não sei explicar… então às vezes eu grito.”</p>
+      <p class="fala">“Se você me abraçar antes de perguntar, eu consigo me acalmar e te contar o que aconteceu.”</p>
+      <p class="nota"><span class="tag pend">Pendente</span> Quem faz a voz e que idade a voz aparenta.</p></div>
+  </div>
+
+  <h3>Banco de reações <span class="tag ok">Arquivos da Aila</span> <span class="tag pend">Nomes a confirmar</span></h3>
+  <p class="nota" style="margin-bottom:12px">Todas no traço oficial e sem fundo. Os nomes com ✓ vieram escritos no desenho. Os outros são sugestões pelo que o desenho mostra. Os arquivos estão em <code>06-ASSETS/02-personagem</code>.</p>
+  <div class="banco">
+    <figure><img src="assets/reacoes/emocinho-ansioso.png" alt="Emocinho: Ansioso ✓"><figcaption>Ansioso ✓<small>ansiedade, preocupação</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-surpreso.png" alt="Emocinho: Surpreso ✓"><figcaption>Surpreso ✓<small>surpresa, novidade</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-confianca.png" alt="Emocinho: Confiança ✓"><figcaption>Confiança ✓<small>“eu consigo”</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-duvida.png" alt="Emocinho: Dúvida"><figcaption>Dúvida<small>não entendeu, pergunta</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-ideia.png" alt="Emocinho: Ideia"><figcaption>Ideia<small>descoberta, solução</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-espelho.png" alt="Emocinho: Autoestima"><figcaption>Autoestima<small>se olhar com carinho</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-carinho.png" alt="Emocinho: Carinho"><figcaption>Carinho<small>amor, gratidão</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-heroi.png" alt="Emocinho: Coragem"><figcaption>Coragem<small>superação, conquista</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-luta.png" alt="Emocinho: Pronto para enfrentar"><figcaption>Pronto para enfrentar<small>lidar com a raiva</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-forca.png" alt="Emocinho: Força"><figcaption>Força<small>esforço, persistência</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-corrida.png" alt="Emocinho: Energia"><figcaption>Energia<small>movimento, agitação</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-relogio.png" alt="Emocinho: Hora de esperar"><figcaption>Hora de esperar<small>rotina, paciência</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-leitura.png" alt="Emocinho: Leitura"><figcaption>Leitura<small>aprender, livros</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-astronauta.png" alt="Emocinho: Imaginação"><figcaption>Imaginação<small>curiosidade, explorar</small></figcaption></figure>
+    <figure><img src="assets/reacoes/emocinho-dinheiro.png" alt="Emocinho: Dinheiro"><figcaption>Dinheiro<small>mesada, consumo</small></figcaption></figure>
+    <figure><img src="assets/emo-05.png" alt=""><figcaption>Calma<small>Medidor · respiração</small></figcaption></figure>
+    <figure><img src="assets/emo-06.png" alt=""><figcaption>Medo<small>Medidor · susto</small></figcaption></figure>
+    <figure><img src="assets/emo-04.png" alt=""><figcaption>Frustração<small>Medidor · “não deu certo”</small></figcaption></figure>
+    <figure><img src="assets/emo-01.png" alt=""><figcaption>Incômodo<small>Medidor · impaciente</small></figcaption></figure>
+    <figure><img src="assets/emo-02.png" alt=""><figcaption>Raiva<small>Medidor · a raiva chegando</small></figcaption></figure>
+    <figure><img src="assets/emo-03.png" alt=""><figcaption>Fúria<small>Medidor · raiva no máximo</small></figcaption></figure>
+    <figure><img src="assets/explosao.png" alt=""><figcaption>Explosão<small>O Vulcão da Calma</small></figcaption></figure>
+    <figure><img src="assets/aprender.png" alt=""><figcaption>Sereno<small>fechamento, “deu certo”</small></figcaption></figure>
+    <figure style="display:grid;place-items:center;border-style:dashed"><figcaption>Faltam<small>tristeza e desmotivado, a pedir ao André</small></figcaption></figure>
   </div>
 
   <h3>Dois estilos, uma regra <span class="tag prop">Proposta</span></h3>
   <div class="grade g2">
-    <div class="card" style="display:flex;gap:16px;align-items:center"><img src="assets/personagem.png" alt="" style="height:130px"><div><h4>Traço oficial (desenho chapado)</h4><p>Para o logo, o Instagram, o site, os ícones, os jogos, o Medidor e a pelúcia. Fundo transparente e leitura rápida.</p></div></div>
-    <div class="card" style="display:flex;gap:16px;align-items:center"><div class="crop" style="width:130px;height:130px;flex-shrink:0;background-image:url(assets/emocinho-joinha-livro1.jpg);background-size:190%;background-position:40% 45%"></div><div><h4>Ilustração de livro (pintada)</h4><p>Para as capas e o miolo dos livros, a capa do curso e as cenas com brilho. É feita pelo André Alves.</p></div></div>
+    <div class="card" style="display:flex;gap:16px;align-items:center"><img src="assets/emocinho-oficial-feliz.png" alt="" style="height:130px"><div><h4>Traço oficial (André)</h4><p>Para o logo, o Instagram, o site, os ícones, os jogos, o Medidor, a animação e a pelúcia.</p></div></div>
+    <div class="card" style="display:flex;gap:16px;align-items:center"><div class="crop" style="width:130px;height:130px;flex-shrink:0;background-image:url(assets/emocinho-joinha-livro1.jpg);background-size:190%;background-position:40% 45%"></div><div><h4>Ilustração de livro (pintada)</h4><p>Para as capas e o miolo dos livros e para as cenas com brilho.</p></div></div>
   </div>
-  <p class="nota" style="margin-top:8px">Regra: <b>nunca misturar os dois estilos na mesma peça.</b></p>
-
-  <h3>Banco de expressões <span class="tag pend">Nomes a confirmar</span></h3>
-  <div class="banco">
-    <figure><img src="assets/personagem.png" alt=""><figcaption>Apresentando<small>pose oficial · logo</small></figcaption></figure>
-    <figure><img src="assets/aprender.png" alt=""><figcaption>Sereno / feliz<small>fechamento, “deu certo”</small></figcaption></figure>
-    <figure><img src="assets/emo-05.png" alt=""><figcaption>Calma<small>respiração, acolhimento</small></figcaption></figure>
-    <figure><img src="assets/emo-06.png" alt=""><figcaption>Susto / medo<small>medo, ansiedade</small></figcaption></figure>
-    <figure><img src="assets/emo-04.png" alt=""><figcaption>Frustração<small>“não deu certo”</small></figcaption></figure>
-    <figure><img src="assets/emo-01.png" alt=""><figcaption>Incômodo<small>reclamão, impaciente</small></figcaption></figure>
-    <figure><img src="assets/emo-02.png" alt=""><figcaption>Raiva<small>a raiva chegando</small></figcaption></figure>
-    <figure><img src="assets/emo-03.png" alt=""><figcaption>Fúria<small>raiva no máximo</small></figcaption></figure>
-    <figure><img src="assets/explosao.png" alt=""><figcaption>Explosão<small>Vulcão da Calma</small></figcaption></figure>
-    <figure style="display:grid;place-items:center;border-style:dashed"><figcaption>Faltam<small>tristeza · ansiedade · desmotivado (Medidor), a pedir ao André</small></figcaption></figure>
-  </div>
+  <p class="nota" style="margin-top:8px">As artes do mockup do perfil usam um Emocinho em 3D feito por IA. A proposta é manter o mesmo fundo e o mesmo brilho dessas artes, mas com o <b>Emocinho oficial</b>, para que o personagem seja sempre o mesmo.</p>
 
   <h3>O Coração, o 2º personagem <span class="tag pend">Pendente</span></h3>
   <div class="grade g2" style="align-items:center">
     <div class="crop" style="aspect-ratio:16/10;background-image:url(assets/abertura-livro1.jpg);background-size:150%;background-position:20% 62%"></div>
-    <div><p>Ele aparece com o Emocinho na abertura e na contracapa do Livro 1, e dá nome à coleção “<b>Sinta o Coração</b> com Emocinho”. A Aila precisa definir o <b>nome</b>, a <b>personalidade</b> e o <b>papel</b> dele (por exemplo: o Emocinho é a mente e o Coração é o sentir).</p>
-    <p class="nota">Também falta definir para os vídeos com voz e animação: a idade, o jeito de falar, as palavras preferidas e quem faz a voz.</p></div>
+    <div><p>Ele aparece com o Emocinho na abertura e na contracapa do Livro 1, e dá nome à coleção “<b>Sinta o Coração</b> com Emocinho”. A Aila precisa definir o <b>nome</b>, a <b>personalidade</b> e o <b>papel</b> dele (por exemplo: o Emocinho é a mente e o Coração é o sentir).</p></div>
   </div>
   <p class="nota" style="margin-top:14px"><span class="tag pend">Atenção</span> O personagem está em fase de licenciamento. Confirmar em contrato com o André Alves quem tem os direitos, principalmente antes de fazer a pelúcia.</p>
   <div class="feedback" data-fb="06"></div>
@@ -579,7 +668,7 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
   <div class="grade g3">
     <div class="card"><h4>Com os pais</h4><p>Acolhe primeiro e ensina depois. Usa a dor do dia a dia (“hora de dormir”, “saída da escola”). Não culpa ninguém.</p></div>
     <div class="card"><h4>Com os profissionais</h4><p>Técnico, objetivo, com fundamento. Fala de sessão, de faixa etária e de aplicação prática.</p></div>
-    <div class="card"><h4>Com as crianças (o Emocinho)</h4><p>Frases curtas, perguntas e convites: “Vamos respirar juntos?” Tudo adequado à idade.</p></div>
+    <div class="card"><h4>Com as crianças (o Emocinho)</h4><p>O Emocinho fala como o cérebro da criança, em primeira pessoa: “Quando a raiva chega, parece que um vulcão acorda aqui dentro.” Frases curtas e adequadas à idade (capítulo 06).</p></div>
   </div>
 
   <h3>Assim sim, assim não <span class="tag prop">Proposta</span></h3>
@@ -606,6 +695,8 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
     <div class="elem"><div class="vis" style="font-size:2.6rem;color:var(--dourado)">✦ ✧ ✦</div><h4>Brilhos</h4><p class="nota">Estrelas de 4 pontas em dourado ou branco. No máximo 3 por peça.</p></div>
     <div class="elem"><div class="vis"><div class="nuvem">E SE… MAS… SERÁ?</div></div><h4>Nuvem do “e se”</h4><p class="nota">É a ansiedade. Serve para a série de ansiedade e o curso Raio-X.</p></div>
     <div class="elem"><div class="vis"><svg viewBox="0 0 200 60" width="180" aria-hidden="true"><path d="M0 34 H70 L80 34 L88 10 L98 52 L106 22 L112 34 H140" fill="none" stroke="#2BB58F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 26 c0-8 12-10 14 0 c2-10 14-8 14 0 c0 10-14 18-14 22 c0-4-14-12-14-22z" fill="none" stroke="#F26D6F" stroke-width="3"/></svg></div><h4>Batimento + coração</h4><p class="nota">Vem do logo “Sinta o Coração”. Usar como divisor e sublinhado.</p></div>
+    <div class="elem"><div class="vis" style="background:var(--noite);border-radius:18px"><span class="pilula-ouro">Temporada 01</span></div><h4>Faixa de temporada</h4><p class="nota">Amarelo-ouro com brilho e borda âmbar. Marca a temporada e o episódio. <span class="tag ok">Decidido</span></p></div>
+    <div class="elem"><div class="vis" style="background:var(--noite);border-radius:18px"><div class="anel-ouro" style="width:70px;height:70px"><svg viewBox="0 0 24 24" fill="none" stroke="#F6D57A" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div></div><h4>Ícone de destaque</h4><p class="nota">Ícone de linha em ouro, dentro de um anel dourado, sobre Azul-Noite. <span class="tag ok">Decidido</span></p></div>
   </div>
   <h3>Formas e botões</h3>
   <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">
@@ -622,78 +713,101 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
 <section class="cap" id="imagem" data-cap="09 Foto e cenário">
   <div class="num">09 · Foto, vídeo e cenário</div>
   <h2>A Aila na frente, o Emocinho ao lado.</h2>
-  <p class="lead">O formato é <b>método profissional com a Aila na frente</b> <span class="tag ok">Decidido</span>. O cenário de gravação já foi definido por ela.</p>
-  <div class="grade g3" style="margin-top:24px">
-    <div class="crop" style="aspect-ratio:3/4;background-image:url(assets/aila-portrait.jpg);background-position:center top"></div>
-    <div class="card"><h4>Cenário de gravação <span class="tag ok">Decidido</span></h4><ul><li>Fundo de tecido de camurça <b>creme</b> (combina com o Creme da marca)</li><li>Luz de LED <b>azul</b> no fundo (combina com o Azul-Noite)</li><li>Uma cadeira, uma mesa e o <b>boneco do Emocinho</b> à vista</li><li>Gravação em casa, de manhã, com celular, tripé e iluminação</li><li>Roteiro lido no teleprompter</li></ul></div>
-    <div class="card"><h4>Regras de imagem <span class="tag prop">Proposta</span></h4><ul><li><b>Roupa:</b> tons lisos de creme, rosa queimado, marinho ou verde-menta, sem estampas nem logos de outras marcas.</li><li><b>Enquadramento:</b> do peito para cima, olhos no terço de cima, com espaço ao lado para o texto ou o Emocinho animado.</li><li><b>Luz:</b> suave e de frente; o rosto nunca fica azul, só o fundo.</li><li><b>Crianças:</b> só o filho da Aila, com termo assinado.</li><li><b>Animações:</b> feitas com IA, didáticas, sempre no traço oficial do personagem.</li></ul></div>
+  <p class="lead">O cenário de gravação foi definido pela Aila <span class="tag ok">Decidido</span>. São só estes cinco elementos, nada mais:</p>
+  <div class="cenario" style="margin-top:22px">
+    <figure><i style="background:repeating-linear-gradient(90deg,#2B2F8F 0 18px,#232779 18px 26px)"></i><figcaption>Cortina<small>azul royal escuro · <code data-copia="#2B2F8F">#2B2F8F</code></small></figcaption></figure>
+    <figure><i style="background:#191D45"></i><figcaption>Jaleco<small>azul-marinho escuro · <code data-copia="#191D45">#191D45</code></small></figcaption></figure>
+    <figure><i style="background:#F3EBDD"></i><figcaption>Mesa<small>marfim · <code data-copia="#F3EBDD">#F3EBDD</code></small></figcaption></figure>
+    <figure><i style="background:#111"></i><figcaption>Cadeira<small>preta</small></figcaption></figure>
+    <figure><i style="background:var(--creme-2) url(assets/emocinho-oficial-feliz.png) center/contain no-repeat"></i><figcaption>Boneco do Emocinho<small>junto com a Aila</small></figcaption></figure>
   </div>
-  <p class="nota" style="margin-top:14px"><span class="tag pend">Pendente</span> Fazer um ensaio de fotos profissional da Aila nesse cenário. As fotos de hoje são do site antigo.</p>
+  <div class="grade g3" style="margin-top:22px">
+    <div class="crop" style="aspect-ratio:1;background-image:url(assets/aila-com-boneco.jpg);background-position:center"></div>
+    <div class="card"><h4>Como fica a cena <span class="tag ok">Decidido</span></h4><ul><li>A Aila sentada numa <b>cadeira preta</b></li><li>Uma <b>mesa cor de marfim</b> à frente</li><li>Uma <b>cortina azul royal escuro</b> atrás</li><li>A Aila de <b>jaleco azul-marinho escuro</b></li><li>O <b>boneco do Emocinho</b> junto com ela</li></ul><p class="nota" style="margin-top:8px">Grava em casa, de manhã, com celular, tripé e iluminação, lendo o roteiro no teleprompter. Este cenário substitui o anterior (camurça creme com LED azul).</p></div>
+    <div class="card"><h4>Regras de imagem <span class="tag prop">Proposta</span></h4><ul><li><b>Enquadramento:</b> do peito para cima, olhos no terço de cima, com espaço ao lado para o texto ou o Emocinho animado.</li><li><b>Luz:</b> suave e de frente no rosto. A cortina fica um pouco mais escura que o rosto, para dar profundidade.</li><li><b>O boneco:</b> virado para a câmera, do lado oposto ao texto.</li><li><b>Crianças:</b> só o filho da Aila, com termo assinado.</li><li><b>Animação:</b> o Emocinho animado sempre igual à folha-modelo do André.</li></ul></div>
+  </div>
+  <p class="nota" style="margin-top:14px"><span class="tag pend">Pendente</span> Fazer um ensaio de fotos da Aila nesse cenário, de jaleco e com o boneco.</p>
   <div class="feedback" data-fb="09"></div>
 </section>
 
 <!-- 10 INSTAGRAM -->
 <section class="cap" id="instagram" data-cap="10 Instagram">
   <div class="num">10 · Instagram · @emocinhooficial</div>
-  <h2>O perfil é a vitrine do método.</h2>
-  <p class="lead">Um perfil só, o <b>@emocinhooficial</b>, da marca <span class="tag ok">Decidido</span>. Os posts antigos ficam e o novo visual vale daqui para frente. Os destaques são os que a Aila pediu.</p>
+  <h2>O perfil é a vitrine do universo.</h2>
+  <p class="lead">Um perfil só, o <b>@emocinhooficial</b> <span class="tag ok">Decidido</span>. O visual segue o mockup que a Aila enviou: <b>fundo azul-noite</b>, <b>ícones dos destaques em amarelo-ouro</b>, foto da Aila com o boneco e três posts fixados no topo <span class="tag ok">Referência da Aila</span>.</p>
   <div class="vitrine" style="margin-top:28px">
-    <div class="celular"><div class="tela">
+    <div class="celular"><div class="tela ig-escura">
       <div class="ig-topo">
         <div class="usr">emocinhooficial</div>
-        <div class="ig-perfil"><div class="av"><img src="assets/personagem.png" alt=""></div><div class="nums"><div><b>—</b>posts</div><div><b>—</b>seguidores</div><div><b>—</b>seguindo</div></div></div>
-        <div class="ig-bio"><b>Método Emocinho · Aila Menezes</b><br>O cérebro da criança ganhou voz. 🧠💗<br>Educação emocional de 0 a 12 anos · psicanalista clínica<br>👇 Livro 1: O Mistério da Ansiedade<br><span class="lk">emocinho.com</span></div>
+        <div class="ig-perfil"><div class="av"><img src="assets/aila-com-boneco.jpg" alt="" style="width:100%;height:100%;object-fit:cover;margin:0"></div><div class="nums"><div><b>—</b>posts</div><div><b>—</b>seguidores</div><div><b>—</b>seguindo</div></div></div>
+        <div class="ig-bio"><b>Aila Menezes | Educação Emocional Infantil</b><br>🧠 Criadora do Universo Emocinho<br>❤️ Fortalecendo mentes. Transformando gerações.<br>✨ O cérebro da criança ganhou voz.<br>👇 Livros, cursos e kits<br><span class="lk">produtos.emocinho.com</span></div>
       </div>
       <div class="ig-dest">
-        <figure><div class="bola" style="background:var(--rosa)"><svg viewBox="0 0 24 24" fill="#173A70"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></div>Comece aqui</figure>
-        <figure><div class="bola" style="background:var(--amarelo)"><svg viewBox="0 0 24 24" fill="none" stroke="#173A70" stroke-width="2"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 016 0"/></svg></div>Produtos</figure>
-        <figure><div class="bola" style="background:var(--azul)"><svg viewBox="0 0 24 24" fill="#173A70"><path d="M8 5v14l11-7z"/></svg></div>Curso</figure>
-        <figure><div class="bola" style="background:var(--menta)"><svg viewBox="0 0 24 24" fill="none" stroke="#173A70" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div>Sobre a Aila</figure>
-        <figure><div class="bola" style="background:var(--lilas)"><svg viewBox="0 0 24 24" fill="none" stroke="#173A70" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/></svg></div>Depoimentos</figure>
+        <figure><div class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#F6D57A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div>Sobre Mim</figure>
+        <figure><div class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#F6D57A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4a3 3 0 00-3 3 3 3 0 00-2 5 3 3 0 002 5 3 3 0 006 1V5a3 3 0 00-3-1zM15 4a3 3 0 013 3 3 3 0 012 5 3 3 0 01-2 5 3 3 0 01-6 1"/></svg></div>Cérebro em Foco</figure>
+        <figure><div class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#F6D57A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4c3 0 6 3 6 6l-7 7-6-6z"/><path d="M7 11l-3 1 2 2M13 17l-1 3-2-2"/></svg></div>Missão Emocinho</figure>
+        <figure><div class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#F6D57A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="1"/><path d="M4 8l2-4h12l2 4M10 11v6l5-3z"/></svg></div>Temporadas</figure>
+        <figure><div class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#F6D57A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h7a2 2 0 012 2v12a2 2 0 00-2-2H4zM20 6h-7a2 2 0 00-2 2v12a2 2 0 012-2h7z"/></svg></div>Livros</figure>
+        <figure><div class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#F6D57A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-4 10 4-10 4z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg></div>Cursos</figure>
+        <figure><div class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#F6D57A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h4l5 3 8-4"/><path d="M12 11c-2-1-3-2-3-4a2 2 0 013-1 2 2 0 013 1c0 2-1 3-3 4z"/></svg></div>Massagem Guiada</figure>
+        <figure><div class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#F6D57A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l11-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></div>Músicas</figure>
+        <figure><div class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#F6D57A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9" width="16" height="11" rx="1"/><path d="M3 9h18M12 9v11M12 9c-2-4-6-4-6-1s6 1 6 1 6 2 6-1-4-3-6 1"/></svg></div>Kits e Produtos</figure>
       </div>
       <div class="ig-grade">
-        <div class="post" style="background:var(--noite);color:#fff"><span class="mini" style="color:var(--dourado)">Série · Ansiedade 1/5</span><span class="t">O friozinho na barriga <i style="color:var(--rosa)">tem nome.</i></span><img class="pers" src="assets/emo-06.png" alt=""></div>
+        <div class="post" style="padding:0"><img class="foto" src="assets/aila-com-boneco.jpg" alt=""><span class="pino">📌</span><span class="selo" style="position:absolute;left:8%;bottom:10%">Sobre mim</span></div>
+        <div class="post" style="background:radial-gradient(circle at 50% 30%,#22307A,var(--noite) 70%);color:#fff;align-items:center;text-align:center"><span class="pino">📌</span><img src="assets/emocinho-oficial-feliz.png" alt="" style="height:52%;margin:0 auto"><span class="t" style="max-width:100%;font-size:10px">O cérebro da criança <i style="color:var(--ouro-brilho)">ganhou voz.</i></span></div>
+        <div class="post" style="background:linear-gradient(160deg,var(--royal),var(--noite));color:#fff"><span class="pino">📌</span><span class="selo">Missão Emocinho</span><span class="t">Transformada para <i style="color:var(--ouro-brilho)">transformar.</i></span></div>
+        <div class="post" style="background:linear-gradient(160deg,#3A2F8F,var(--noite));color:#fff"><span class="selo">Temporada 1</span><span class="t">O Mistério da <i style="color:var(--rosa)">Ansiedade</i></span><img class="pers" src="assets/reacoes/emocinho-ansioso.png" alt=""></div>
+        <div class="post" style="background:linear-gradient(160deg,#FF6B6B,var(--noite) 85%);color:#fff"><span class="selo">Temporada 2</span><span class="t">Raiva · <i style="color:var(--ouro-brilho)">O Vulcão da Calma</i></span><img class="pers" src="assets/emo-03.png" alt=""></div>
+        <div class="post" style="background:var(--noite-2);color:#fff"><span class="selo">Cérebro em foco</span><span class="t">De onde vem o <i style="color:var(--rosa)">friozinho na barriga?</i></span><img class="pers" src="assets/reacoes/emocinho-ideia.png" alt=""></div>
         <div><img class="foto" src="assets/aila-portrait.jpg" alt=""></div>
-        <div class="post" style="background:var(--creme);color:var(--marinho)"><span class="mini">Família Emocinho</span><span class="t">Birra é comunicação.</span><img class="pers" src="assets/emo-02.png" alt=""></div>
-        <div class="post" style="background:var(--menta);color:var(--marinho)"><span class="mini">Ferramenta</span><span class="t">Respiração do Ar Mágico</span><img class="pers" src="assets/emo-05.png" alt=""></div>
         <div><img class="foto" src="assets/capa-livro1.jpg" alt=""></div>
-        <div class="post" style="background:var(--marinho);color:#fff"><span class="mini" style="color:var(--dourado)">Frase</span><span class="t" style="font-style:italic">O Emocinho não acusa. Ele traduz.</span></div>
-        <div><img class="foto" src="assets/cena-quarto-livro1.jpg" alt=""></div>
-        <div class="post" style="background:var(--amarelo);color:var(--marinho)"><span class="mini">Pergunta da Família</span><span class="t">Como lidar com cada fase?</span><img class="pers" src="assets/personagem.png" alt=""></div>
-        <div class="post" style="background:var(--noite);color:#fff"><span class="mini" style="color:var(--dourado)">Curso</span><span class="t">Raio-X da <i style="color:var(--rosa)">Ansiedade</i></span></div>
+        <div class="post" style="background:linear-gradient(160deg,var(--jaleco),var(--noite));color:#fff"><span class="selo">Massagem guiada</span><span class="t">Um toque que <i style="color:var(--rosa)">acalma.</i></span><img class="pers" src="assets/reacoes/emocinho-carinho.png" alt=""></div>
       </div>
     </div></div>
 
     <div style="flex:1;min-width:300px">
-      <div class="card spec"><table>
+      <div class="card"><h4>Nome do perfil <span class="tag ok">Referência da Aila</span></h4><p>Aila Menezes | Educação Emocional Infantil</p></div>
+      <div class="card" style="margin-top:14px"><h4>Bio enviada pela Aila <span class="tag ok">Decidido</span></h4><p class="bio">🧠 Criadora do Universo Emocinho®<br>❤️ Fortalecendo mentes. Transformando gerações.<br>✨ O cérebro da criança ganhou voz.<br>👇 Faça parte dessa missão</p>
+        <h4 style="margin-top:14px">Nossa revisão <span class="tag prop">Proposta</span></h4>
+        <ul><li><b>Está boa:</b> curta, fácil de ler e com a frase da marca.</li><li><b>Tirar o ®</b> até o INPI conceder o registro (capítulo 18).</li><li><b>Trocar a última linha</b> por algo que diga o que tem no link. “Faça parte dessa missão” é bonito, mas não diz para onde a pessoa vai.</li></ul>
+        <p class="bio" style="margin-top:10px">🧠 Criadora do Universo Emocinho<br>❤️ Fortalecendo mentes. Transformando gerações.<br>✨ O cérebro da criança ganhou voz.<br>👇 Livros, cursos e kits</p><p class="nota">140 caracteres. O limite do Instagram é 150.</p></div>
+      <div class="card" style="margin-top:14px"><h4>Destaques <span class="tag ok">Referência da Aila</span></h4><p>Sobre Mim · Cérebro em Foco · Missão Emocinho · Temporadas · Livros · Cursos · Massagem Guiada · Músicas · Kits e Produtos</p><p class="nota">Ícone de linha em amarelo-ouro, dentro de um anel dourado, sobre Azul-Noite.</p></div>
+      <div class="card" style="margin-top:14px"><h4>Posts fixados <span class="tag ok">Referência da Aila</span></h4><ol style="margin-left:18px"><li><b>Sobre mim</b>: Aila Menezes, minha história, formação e propósito.</li><li><b>O cérebro da criança ganhou voz.</b></li><li><b>Missão Emocinho</b>: transformada para transformar.</li></ol></div>
+      <div class="card spec" style="margin-top:14px"><table>
         <tr><th>Peça</th><th>Tamanho</th><th>Modo</th></tr>
-        <tr><td>Foto de perfil</td><td>320×320 (recorte em círculo)</td><td>Símbolo sobre creme</td></tr>
-        <tr><td>Post / carrossel</td><td>1080×1350 (4:5)</td><td>Dia ou Noite</td></tr>
+        <tr><td>Foto de perfil</td><td>320×320 (recorte em círculo)</td><td>Aila com o boneco do Emocinho</td></tr>
+        <tr><td>Post / carrossel</td><td>1080×1350 (4:5)</td><td>Noite (padrão) ou Dia</td></tr>
         <tr><td>Prévia na grade</td><td>Recorte 3:4 no centro</td><td>Texto longe das bordas</td></tr>
         <tr><td>Stories e Reels</td><td>1080×1920 (9:16)</td><td>Área segura: 250 px em cima e 340 px embaixo</td></tr>
-        <tr><td>Capa do Reels</td><td>1080×1920, com o centro 1080×1440 legível</td><td>Título em Instrument Serif</td></tr>
-        <tr><td>Capas de destaque</td><td>1080×1920, ícone centralizado</td><td>Fundo nas cores das emoções</td></tr>
+        <tr><td>Capas de destaque</td><td>1080×1920, ícone centralizado</td><td>Ícone ouro sobre Azul-Noite</td></tr>
       </table></div>
-      <div class="card" style="margin-top:14px"><h4>Bio proposta <span class="tag prop">Proposta</span></h4><p style="font-size:.9rem">Método Emocinho · Aila Menezes<br>O cérebro da criança ganhou voz. 🧠💗<br>Educação emocional de 0 a 12 anos · psicanalista clínica<br>👇 Livro 1: O Mistério da Ansiedade</p><p class="nota">O link leva a uma página de links no site (emocinho.com/links) com: Livro 1, Curso, Sobre a Aila e WhatsApp.</p></div>
-      <div class="card" style="margin-top:14px"><h4>Ritmo da grade</h4><p>A grade alterna 3 tipos de post: <b>conteúdo</b> (fundo nas cores das emoções), <b>Aila</b> (foto ou vídeo) e <b>Noite</b> (frase, curso ou lançamento). Cada série tem um chapéu fixo, por exemplo: “Série · Ansiedade 1/5”.</p></div>
+      <p class="nota" style="margin-top:10px"><span class="tag pend">Pendente</span> O link do mockup é <b>produtos.emocinho.com</b>. Confirmar se esse endereço existe.</p>
     </div>
+  </div>
+
+  <h3>Referência enviada pela Aila</h3>
+  <div class="grade g2" style="align-items:start">
+    <img class="ref-img" src="assets/ref-mockup-perfil.jpg" alt="Mockup do perfil do Instagram enviado pela Aila">
+    <div class="card"><h4>O que adotamos</h4><ul><li>Fundo azul-noite, quase preto.</li><li>Destaques com ícone e anel em amarelo-ouro.</li><li>Foto da Aila abraçando o Emocinho.</li><li>Os três posts fixados e as temporadas.</li><li>A Aila de jaleco azul-marinho, com o Emocinho bordado.</li></ul>
+      <h4 style="margin-top:14px">O que ajustamos <span class="tag prop">Proposta</span></h4><ul><li>“Programa Emocinho®” vira “Universo Emocinho”, sem o ® por enquanto.</li><li>O Emocinho em 3D das artes vira o Emocinho oficial, com o mesmo fundo e o mesmo brilho.</li><li>A Raiva passa a ser a Temporada 2, porque a Ansiedade já é a 1.</li></ul></div>
   </div>
 
   <h3>Peças-modelo</h3>
   <div class="vitrine">
     <div class="peca feed" style="background:var(--noite);color:#fff">
-      <div class="pad"><span style="font:900 .6rem var(--texto);letter-spacing:.2em;color:var(--dourado)">SÉRIE · ANSIEDADE · 1/5</span>
+      <div class="pad"><span style="font:900 .6rem var(--texto);letter-spacing:.2em;color:var(--dourado)">TEMPORADA 1 · ANSIEDADE · EP. 1</span>
         <div style="font-family:var(--serif);font-size:2.3rem;line-height:1.02;margin-top:14px;position:relative;z-index:1">O friozinho na barriga <i style="color:var(--rosa)">tem nome.</i></div>
         <p style="font-size:.8rem;color:#B8C3DA;margin-top:10px;max-width:60%;position:relative;z-index:1">E a criança só aprende a lidar com ele quando alguém dá esse nome.</p>
-        <img src="assets/emo-06.png" alt="" style="position:absolute;right:-10px;bottom:40px;width:48%">
-        <div class="rodape"><img src="assets/logo-emocinho-site-branco.png" alt=""><span style="color:#B8C3DA">arraste →</span></div></div>
+        <img src="assets/reacoes/emocinho-ansioso.png" alt="" style="position:absolute;right:-6px;bottom:40px;width:42%">
+        <div class="rodape"><img src="assets/logo-nome-emocinho-branco.png" alt=""><span style="color:#B8C3DA">arraste →</span></div></div>
     </div>
     <div class="peca feed" style="background:var(--creme)">
       <div class="pad" style="color:var(--marinho)"><span style="font:900 .6rem var(--texto);letter-spacing:.2em">FERRAMENTA DO EMOCINHO</span>
         <div style="font-family:var(--serif);font-size:2.1rem;line-height:1.05;margin-top:14px">Respiração do <i style="color:var(--coracao)">Ar Mágico</i></div>
         <ol style="font-size:.8rem;margin:14px 0 0 18px;max-width:62%;line-height:1.5"><li>Inspire pelo nariz, enchendo a barriga como um balão.</li><li>Segure: 1, 2, 3…</li><li>Solte beeem devagar pela boca.</li></ol>
         <div style="position:absolute;right:18px;bottom:52px;width:40%;background:var(--menta);border-radius:50%;aspect-ratio:1;display:grid;place-items:center"><img src="assets/emo-05.png" alt="" style="width:80%"></div>
-        <div class="rodape"><img src="assets/logo-emocinho-site-marinho.png" alt=""><span>Família Emocinho</span></div></div>
+        <div class="rodape"><img src="assets/logo-nome-emocinho-marinho.png" alt=""><span>Família Emocinho</span></div></div>
     </div>
     <div class="peca story" style="background:radial-gradient(circle at 50% 35%,#2A2F6B,var(--noite) 70%);color:#fff">
       <div class="pad" style="align-items:center;text-align:center;padding-top:60px">
@@ -701,7 +815,7 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
         <div style="font-family:var(--serif);font-size:1.7rem;line-height:1.05;margin-top:18px">Hoje tem live com a <i style="color:var(--rosa)">Aila</i></div>
         <p style="font-size:.75rem;color:#B8C3DA;margin-top:8px">Ansiedade na volta às aulas · 20h</p>
         <span class="pilula" style="background:var(--rosa);color:var(--noite);margin-top:16px;padding:8px 18px;font-size:.75rem">Lembrar-me</span>
-        <div class="rodape" style="width:100%;justify-content:center;margin-bottom:30px"><img src="assets/logo-emocinho-site-branco.png" alt=""></div></div>
+        <div class="rodape" style="width:100%;justify-content:center;margin-bottom:30px"><img src="assets/logo-nome-emocinho-branco.png" alt=""></div></div>
     </div>
   </div>
   <div class="feedback" data-fb="10"></div>
@@ -713,7 +827,7 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
   <h2>A mesma vitrine, para a família que está lá.</h2>
   <p class="lead">A página repete a identidade do Instagram, porque muitas mães e avós estão no Facebook. Os posts podem ser os mesmos. Só a capa é própria. <span class="tag prop">Proposta</span></p>
   <div class="banner" style="aspect-ratio:820/312;max-width:900px;margin-top:24px;background:radial-gradient(500px 260px at 72% 50%,rgba(252,155,150,.3),transparent 60%),var(--noite)">
-    <div class="conteudo"><img src="assets/personagem.png" alt="" style="height:72%"><div><div class="lock-metodo" style="color:var(--dourado)">Método</div><img src="assets/logo-emocinho-site-branco.png" alt="" style="height:54px"><div style="font-family:var(--serif);font-style:italic;color:#fff;font-size:1.3rem;margin-top:4px">O cérebro da criança ganhou voz.</div></div></div>
+    <div class="conteudo"><img src="assets/emocinho-oficial-feliz.png" alt="" style="height:72%"><div><img src="assets/logo-nome-emocinho-branco.png" alt="" style="height:54px"><div style="font-family:var(--serif);font-style:italic;color:#fff;font-size:1.3rem;margin-top:4px">O cérebro da criança ganhou voz.</div></div></div>
     <div class="seguro" style="left:12%;right:12%;top:10%;bottom:10%"><span style="top:4px;left:6px">Área segura (aparece no celular)</span></div>
   </div>
   <div class="card spec" style="margin-top:18px;max-width:900px"><table>
@@ -729,16 +843,16 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
 <section class="cap" id="linkedin" data-cap="12 LinkedIn">
   <div class="num">12 · LinkedIn</div>
   <h2>Onde falam a autora e a especialista.</h2>
-  <p class="lead">O LinkedIn é o canal da <b>Aila como profissional</b>: escolas, clínicas, convites para palestras e para a formação de professores. Usa o <b>Modo Noite</b> e um tom técnico. <span class="tag prop">Proposta</span></p>
+  <p class="lead">O LinkedIn é o canal da <b>Aila como profissional</b>: famílias, escolas, clínicas, convites para palestras e formação para professores <span class="tag ok">Decidido</span>. Usa o <b>Modo Noite</b> e um tom técnico. <span class="tag prop">Proposta</span></p>
   <div class="banner" style="aspect-ratio:1584/396;max-width:1000px;margin-top:24px;background:linear-gradient(90deg,var(--noite) 45%,var(--noite-2))">
     <div class="conteudo" style="justify-content:flex-end;padding-right:5%;gap:30px">
-      <div style="text-align:right;color:#fff"><div style="font-family:var(--serif);font-size:1.9rem;line-height:1.05">Educação emocional infantil,<br><i style="color:var(--rosa)">da gestação aos 12 anos.</i></div><div style="font-size:.78rem;color:#B8C3DA;margin-top:6px;letter-spacing:.06em">CRIADORA DO MÉTODO EMOCINHO · PALESTRAS · FORMAÇÃO DE PROFESSORES</div></div>
-      <img src="assets/personagem.png" alt="" style="height:80%">
+      <div style="text-align:right;color:#fff"><div style="font-family:var(--serif);font-size:1.9rem;line-height:1.05">Educação emocional infantil,<br><i style="color:var(--rosa)">da gestação aos 12 anos.</i></div><div style="font-size:.78rem;color:#B8C3DA;margin-top:6px;letter-spacing:.06em">FAMÍLIAS · ESCOLAS · CLÍNICAS · PALESTRAS · FORMAÇÃO PARA PROFESSORES</div></div>
+      <img src="assets/emocinho-oficial-feliz.png" alt="" style="height:80%">
     </div>
     <div class="seguro" style="left:0;width:28%;bottom:0;height:62%;border-color:rgba(255,255,255,.5)"><span style="color:#fff;top:4px;left:6px">Foto de perfil cobre esta área</span></div>
   </div>
   <div class="grade g2" style="margin-top:18px;max-width:1000px">
-    <div class="card"><h4>Título do perfil</h4><p>Psicanalista clínica · Psicopedagoga · Criadora do Método Emocinho · Autora da coleção “Sinta o Coração com Emocinho” · Palestrante</p></div>
+    <div class="card"><h4>Título do perfil <span class="tag ok">Decidido</span></h4><p><b>Aila Menezes | Pedagoga, Psicopedagoga, Psicanalista Clínica e Massoterapeuta</b></p><p class="nota" style="margin-top:6px">Na seção “Sobre” e nos convites, a lista de quem ela atende fica: famílias, escolas, clínicas, convites para palestras e formação para professores.</p></div>
     <div class="card spec"><table><tr><th>Peça</th><th>Tamanho</th></tr><tr><td>Banner pessoal</td><td>1584×396</td></tr><tr><td>Capa da página da empresa</td><td>1128×191</td></tr><tr><td>Foto</td><td>Foto profissional da Aila, 400×400</td></tr><tr><td>Post</td><td>1080×1350 ou documento em PDF (carrossel)</td></tr></table></div>
   </div>
   <div class="feedback" data-fb="12"></div>
@@ -748,7 +862,7 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
 <section class="cap" id="tiktok" data-cap="13 TikTok">
   <div class="num">13 · TikTok</div>
   <h2>O Emocinho fala, a Aila explica.</h2>
-  <p class="lead">Vídeos curtos em séries, com o Emocinho animado (voz e animação <span class="tag ok">Decidido</span>) e a Aila no cenário creme. O texto na tela fica sempre dentro da área segura. <span class="tag prop">Proposta</span></p>
+  <p class="lead">Vídeos curtos em séries, com o Emocinho animado (voz e animação <span class="tag ok">Decidido</span>) e a Aila no cenário (cortina azul royal, jaleco marinho). O texto na tela fica sempre dentro da área segura. <span class="tag prop">Proposta</span></p>
   <div class="vitrine" style="margin-top:24px">
     <div class="celular"><div class="tela" style="background:linear-gradient(#E9DCD3,#D9C6BA)">
       <img src="assets/aila-portrait.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9">
@@ -777,9 +891,15 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
   <h2>O canal das aulas e das séries longas.</h2>
   <p class="lead">O canal usa o <b>Modo Noite</b>. É onde ficam as aulas abertas, as séries completas e a vitrine do curso Raio-X da Ansiedade. <span class="tag prop">Proposta</span></p>
   <div class="banner" style="aspect-ratio:2560/1440;max-width:900px;margin-top:24px;background:radial-gradient(600px 300px at 50% 50%,rgba(252,155,150,.25),transparent 65%),var(--noite-2)">
-    <div class="conteudo"><img src="assets/personagem.png" alt="" style="height:22%"><div><div class="lock-metodo" style="color:var(--dourado)">Método</div><img src="assets/logo-emocinho-site-branco.png" alt="" style="height:38px"><div style="font-family:var(--serif);font-style:italic;color:#fff;font-size:1rem">Vídeo novo toda semana · com Aila Menezes</div></div></div>
+    <div class="conteudo"><img src="assets/emocinho-oficial-feliz.png" alt="" style="height:22%"><div><img src="assets/logo-nome-emocinho-branco.png" alt="" style="height:38px"><div style="font-family:var(--serif);font-style:italic;color:#fff;font-size:1rem">Vídeo novo toda semana · com Aila Menezes</div></div></div>
     <div class="seguro" style="left:19.8%;right:19.8%;top:35.3%;bottom:35.3%"><span>Área segura 1546×423 (aparece em todos os aparelhos)</span></div>
   </div>
+  <h3>Temporadas <span class="tag ok">Referência da Aila</span></h3>
+  <div class="grade g2" style="align-items:center">
+    <img class="ref-img" src="assets/ref-banner-ansiedade.jpg" alt="Banner da Temporada 1: O Mistério da Ansiedade">
+    <div class="card"><p>Cada temporada é uma emoção, com um banner próprio: faixa em amarelo-ouro, título grande e o Emocinho ao lado da criança. A arte enviada mostra a nuvem do “Vai que… E se… Mas… Será…”, que é a ansiedade.</p><p class="nota" style="margin-top:8px"><span class="tag prop">Proposta</span> Refazer a arte com o Emocinho oficial no lugar do Emocinho em 3D, mantendo o quarto, a luz e a nuvem.</p></div>
+  </div>
+
   <h3>Miniatura (thumbnail)</h3>
   <div class="vitrine">
     <div class="yt-thumb" style="background:var(--noite-2)">
@@ -810,14 +930,14 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
   <p class="lead">A Aila vende pelo WhatsApp <span class="tag ok">Decidido</span>. Por isso o tom ali é o mais acolhedor de todos: primeiro escuta, depois indica o produto. <span class="tag prop">Proposta de mensagens</span></p>
   <div class="vitrine" style="margin-top:24px">
     <div class="celular"><div class="tela"><div class="wa">
-      <div class="cab"><div class="av"><img src="assets/personagem.png" alt=""></div><div><b style="font-size:.85rem">Método Emocinho</b><br><span style="font-size:.65rem;opacity:.8">Conta comercial</span></div></div>
+      <div class="cab"><div class="av"><img src="assets/emocinho-oficial-feliz.png" alt=""></div><div><b style="font-size:.85rem">Universo Emocinho</b><br><span style="font-size:.65rem;opacity:.8">Conta comercial</span></div></div>
       <div class="msg eu">Oi! Vi o post sobre ansiedade 😔</div>
       <div class="msg">Oi! Que bom ter você na <b>Família Emocinho</b> 💗<br>Aqui é da equipe da Aila Menezes.<br><br>Me conta: quantos anos tem a criança e o que vocês estão vivendo hoje?</div>
       <div class="msg eu">Ele tem 7 e chora toda noite antes da escola</div>
       <div class="msg">Isso tem nome, e tem jeito de cuidar. 🧠<br>O <b>Livro 1 · O Mistério da Ansiedade</b> foi feito exatamente para esse momento. Posso te mandar como funciona?</div>
     </div></div></div>
     <div style="flex:1;min-width:300px">
-      <div class="card"><h4>Perfil</h4><ul><li><b>Foto:</b> o símbolo sobre creme (640×640)</li><li><b>Nome:</b> Método Emocinho</li><li><b>Descrição:</b> “O cérebro da criança ganhou voz. Educação emocional de 0 a 12 anos, por Aila Menezes.”</li><li><b>Catálogo:</b> Livro 1, kits, curso Raio-X, cada um com capa no padrão da marca</li></ul></div>
+      <div class="card"><h4>Perfil</h4><ul><li><b>Foto:</b> o símbolo sobre creme (640×640)</li><li><b>Nome:</b> Universo Emocinho · Aila Menezes</li><li><b>Descrição:</b> “O cérebro da criança ganhou voz. Educação emocional de 0 a 12 anos, por Aila Menezes.”</li><li><b>Catálogo:</b> Livro 1, kits, curso Raio-X, cada um com capa no padrão da marca</li></ul></div>
       <div class="card" style="margin-top:14px"><h4>Mensagem de ausência</h4><p style="font-size:.92rem">“Oi! Agora a equipe Emocinho está fora do horário, mas sua mensagem é importante para nós. Amanhã cedo a gente responde 💗 Enquanto isso, conheça o método: emocinho.com”</p></div>
       <div class="card" style="margin-top:14px"><h4>Status</h4><p>Usar os mesmos stories do Instagram (1080×1920).</p></div>
     </div>
@@ -832,14 +952,14 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
   <p class="lead">A primeira dobra usa o <b>Modo Noite</b> (elegante, premium). As seções de conteúdo usam o <b>Modo Dia</b>. As páginas são as que a Aila pediu <span class="tag ok">Decidido</span>: Home, Sobre a Aila, Loja, Curso, Área para profissionais, Material grátis e Contato.</p>
   <div class="navegador" style="margin-top:26px">
     <div class="barra"><i></i><i></i><i></i><span>emocinho.com</span></div>
-    <div class="site-head"><div style="display:flex;align-items:center;gap:10px"><img src="assets/personagem.png" alt="" style="height:38px"><img src="assets/logo-emocinho-site-marinho.png" alt="" style="height:24px"></div><nav><span>O Método</span><span>Livros</span><span>Curso</span><span>Profissionais</span><span>Sobre a Aila</span></nav><span class="btn mar" style="padding:8px 16px;font-size:.75rem">Material grátis</span></div>
-    <div class="site-hero"><div><span style="font:900 .65rem var(--texto);letter-spacing:.22em;color:var(--dourado)">MÉTODO EMOCINHO · DE 0 A 12 ANOS</span><h4>O cérebro da criança <em>ganhou voz.</em></h4><p style="color:#B8C3DA;max-width:440px;font-size:.92rem">Por trás de um comportamento tem uma emoção gritando. Aprenda a escutar, com o método criado por Aila Menezes.</p><div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap"><span class="btn prim">Conhecer o Livro 1</span><span class="btn sec">Sou profissional</span></div></div><img src="assets/personagem.png" alt="" style="max-height:260px;margin:auto;filter:drop-shadow(0 20px 40px rgba(252,155,150,.4))"></div>
+    <div class="site-head"><div style="display:flex;align-items:center;gap:10px"><img src="assets/emocinho-oficial-feliz.png" alt="" style="height:38px"><img src="assets/logo-nome-emocinho-marinho.png" alt="" style="height:24px"></div><nav><span>O Método</span><span>Livros</span><span>Curso</span><span>Profissionais</span><span>Sobre a Aila</span></nav><span class="btn mar" style="padding:8px 16px;font-size:.75rem">Material grátis</span></div>
+    <div class="site-hero"><div><span style="font:900 .65rem var(--texto);letter-spacing:.22em;color:var(--dourado)">UNIVERSO EMOCINHO · DE 0 A 12 ANOS</span><h4>O cérebro da criança <em>ganhou voz.</em></h4><p style="color:#B8C3DA;max-width:440px;font-size:.92rem">Por trás de um comportamento tem uma emoção gritando. Aprenda a escutar, com o método criado por Aila Menezes.</p><div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap"><span class="btn prim">Conhecer o Livro 1</span><span class="btn sec">Sou profissional</span></div></div><img src="assets/emocinho-oficial-feliz.png" alt="" style="max-height:260px;margin:auto;filter:drop-shadow(0 20px 40px rgba(252,155,150,.4))"></div>
     <div class="site-cards">
       <div class="card" style="background:var(--azul);border:0"><h4>Para famílias</h4><p style="font-size:.85rem">Livros, kits e o curso Raio-X da Ansiedade.</p></div>
       <div class="card" style="background:var(--menta);border:0"><h4>Para profissionais</h4><p style="font-size:.85rem">Jogos terapêuticos, materiais e formação.</p></div>
       <div class="card" style="background:var(--amarelo);border:0"><h4>Para escolas</h4><p style="font-size:.85rem">O Emocinho como ferramenta pedagógica.</p></div>
     </div>
-    <div class="site-foot"><img src="assets/logo-emocinho-site-branco.png" alt="" style="height:18px"><span>Não substitui o acompanhamento de um profissional.</span><span>WhatsApp · Instagram</span></div>
+    <div class="site-foot"><img src="assets/logo-nome-emocinho-branco.png" alt="" style="height:18px"><span>Não substitui o acompanhamento de um profissional.</span><span>WhatsApp · Instagram</span></div>
   </div>
   <div class="grade g3" style="margin-top:20px">
     <div class="card"><h4>Componentes</h4><p>Botão principal em Rosa, botão institucional em Marinho e cards arredondados (raio de 22 px) nas cores das emoções.</p></div>
@@ -854,7 +974,7 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
   <div class="num">17 · Produtos e materiais</div>
   <h2>Cada produto, a mesma família.</h2>
   <div class="grade g3" style="margin-top:24px">
-    <div><div class="crop" style="aspect-ratio:1;background-image:url(assets/capa-livro1.jpg)"></div><h4 style="margin-top:10px;color:var(--marinho)">Livro 1 <span class="tag ok">Existe</span></h4><p class="nota">Assinatura editorial com letra pincelada, mantida. As correções antes de vender estão em <code>04-PRODUTOS/livro-01-misterio-da-ansiedade.md</code>.</p></div>
+    <div><div class="crop" style="aspect-ratio:1;background-image:url(assets/capa-livro1.jpg)"></div><h4 style="margin-top:10px;color:var(--marinho)">Livro 1 <span class="tag ok">Existe</span></h4><p class="nota">Assinatura editorial com letra pincelada, mantida. As correções antes de vender estão em <code>04-PRODUTOS/livro-01/livro-01-misterio-da-ansiedade.md</code>.</p></div>
     <div><div class="peca" style="aspect-ratio:1;background:var(--noite);color:#fff"><div class="pad" style="justify-content:center">
       <span style="font:900 .6rem var(--texto);letter-spacing:.22em;color:var(--dourado)">UM TREINAMENTO MÉTODO EMOCINHO</span>
       <div style="font-family:var(--serif);font-size:2.4rem;line-height:1;margin-top:10px">Raio-X da <i style="color:var(--rosa)">Ansiedade</i></div>
@@ -873,7 +993,7 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
       <h4 style="margin-top:10px;color:var(--marinho)">Kit e Medidor <span class="tag prop">Proposta</span></h4><p class="nota">Modo Dia, com a escala das emoções.</p></div>
   </div>
   <div class="card" style="margin-top:18px"><h4>Assinatura de e-mail <span class="tag prop">Proposta</span></h4>
-    <div style="display:flex;gap:14px;align-items:center;margin-top:10px"><img src="assets/personagem.png" alt="" style="height:64px"><div style="border-left:2px solid var(--rosa);padding-left:14px;font-size:.88rem"><b style="color:var(--marinho);font-size:1rem">Aila Menezes</b><br>Psicanalista clínica · Criadora do Método Emocinho<br><span style="font-family:var(--serif);font-style:italic;color:var(--marinho)">O cérebro da criança ganhou voz.</span><br><span class="nota">emocinho.com · @emocinhooficial</span></div></div></div>
+    <div style="display:flex;gap:14px;align-items:center;margin-top:10px"><img src="assets/emocinho-oficial-feliz.png" alt="" style="height:64px"><div style="border-left:2px solid var(--rosa);padding-left:14px;font-size:.88rem"><b style="color:var(--marinho);font-size:1rem">Aila Menezes</b><br>Pedagoga, Psicopedagoga, Psicanalista Clínica e Massoterapeuta<br>Criadora do Universo Emocinho<br><span style="font-family:var(--serif);font-style:italic;color:var(--marinho)">O cérebro da criança ganhou voz.</span><br><span class="nota">emocinho.com · @emocinhooficial</span></div></div></div>
   <div class="feedback" data-fb="17"></div>
 </section>
 
@@ -883,9 +1003,9 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
   <h2>Uma marca que cuida não pode descuidar.</h2>
   <div class="grade g2" style="margin-top:24px">
     <div class="card"><h4>Aviso obrigatório <span class="tag ok">Decidido</span></h4><p class="citacao" style="font-size:1.4rem">“Não substitui o acompanhamento de um profissional.”</p><p class="nota">Vai no rodapé do site, nas páginas de venda, nos materiais para os pais e nos livros.</p></div>
-    <div class="card"><h4>Como a Aila se apresenta</h4><ul><li>“Psicanalista clínica” <span class="tag ok">Decidido</span>. Não se apresenta como psicóloga.</li><li>Não promete cura nem diagnóstico.</li><li>Como psicopedagoga, segue o código de ética da ABPp.</li></ul></div>
+    <div class="card"><h4>Como a Aila se apresenta <span class="tag ok">Decidido</span></h4><p><b>Aila Menezes | Pedagoga, Psicopedagoga, Psicanalista Clínica e Massoterapeuta</b></p><ul style="margin-top:8px"><li>Não se apresenta como psicóloga.</li><li>Não promete cura nem diagnóstico.</li><li>Como psicopedagoga, segue o código de ética da ABPp.</li><li>A <b>Massagem Guiada</b> é apresentada como momento de vínculo e relaxamento entre adulto e criança, sem promessa de tratamento.</li></ul></div>
     <div class="card"><h4>Crianças em imagem</h4><ul><li>Só o filho da Aila aparece, com termo assinado <span class="tag ok">Decidido</span>.</li><li>Nunca aparecem pacientes.</li><li>Nunca repostar vídeos reais de violência contra criança. O tema pode ser comentado com ilustração ou com a Aila falando.</li></ul></div>
-    <div class="card"><h4>Marca e personagem</h4><ul><li>Registro no INPI em andamento, com previsão de 3 a 4 meses <span class="tag ok">Informado</span>. Até sair, usar “Emocinho” sem o ®.</li><li>O personagem está em licenciamento. Ter contrato com o André Alves.</li><li>Depoimentos só com autorização por escrito.</li></ul></div>
+    <div class="card"><h4>Marca e personagem</h4><ul><li>Registro no INPI em andamento, com previsão de 3 a 4 meses <span class="tag ok">Informado</span>. Até sair, usar “Emocinho” e “Universo Emocinho” sem o ®. A bio e o mockup enviados usam o ®: tirar até o registro sair.</li><li>O personagem está em licenciamento. Ter contrato com o André Alves.</li><li>Depoimentos só com autorização por escrito.</li></ul></div>
   </div>
   <div class="feedback" data-fb="18"></div>
 </section>
@@ -895,27 +1015,29 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
   <div class="num">19 · Arquivos e pendências</div>
   <h2>O que já temos e o que falta.</h2>
   <div class="grade g2" style="margin-top:24px">
-    <div class="card"><h4>Arquivos neste protótipo (<code>02-BRANDBOOK/prototipo/assets</code>)</h4><ul>
-      <li><code>logo-emocinho-site-marinho.png</code> / <code>-branco.png</code>: logotipo institucional, recortado do site</li>
-      <li><code>logo-emocinho-wordmark-branco.png</code>: letra pincelada dos livros, recortada do PDF em alta</li>
-      <li><code>logo-colecao-sinta-o-coracao.png</code>: logo da coleção, recortado do PDF em alta</li>
-      <li><code>personagem.png</code>, <code>aprender.png</code>, <code>emo-01…06.png</code>, <code>explosao.png</code>: personagem sem fundo</li>
-      <li>As ilustrações do Livro 1 (capa, abertura, cenas)</li>
+    <div class="card"><h4>Arquivos oficiais (<code>06-ASSETS</code>)</h4><ul>
+      <li><code>01-logo</code>: Emocinho feliz sem fundo, o nome EMOCINHO em 6 cores e a imagem original da fonte</li>
+      <li><code>02-personagem</code>: folha-modelo do André, as 15 reações (originais e sem fundo) e as poses antigas</li>
+      <li><code>03-paleta</code>: a paleta oficial enviada pela Aila</li>
+      <li><code>04-fotos-aila</code>: fotos da Aila, incluindo a foto com o boneco</li>
+      <li><code>05-referencias-visuais</code>: mockup do perfil e banner da Temporada 1</li>
+      <li>Os PDFs e as imagens do Livro 1 ficam em <code>04-PRODUTOS/livro-01</code></li>
     </ul></div>
     <div class="card"><h4>Falta para o brandbook final</h4><ul>
-      <li><span class="tag pend">1</span> Redesenhar o logotipo em <b>vetor</b> (SVG/AI)</li>
-      <li><span class="tag pend">2</span> Pegar com o André os <b>arquivos originais</b> do personagem e do Coração, em alta resolução</li>
-      <li><span class="tag pend">3</span> Pedir ao André as expressões que faltam: tristeza, ansiedade e desmotivado</li>
-      <li><span class="tag pend">4</span> Definir o nome e a personalidade do Coração</li>
-      <li><span class="tag pend">5</span> Confirmar a licença das fontes Ever Loose e Dubai (livros)</li>
-      <li><span class="tag pend">6</span> Fazer o ensaio de fotos da Aila no cenário novo</li>
-      <li><span class="tag pend">7</span> Saber o que fazer com a frase antiga e encaixar os métodos SER e MBI</li>
+      <li><span class="tag pend">1</span> Pegar com o André o <b>arquivo original</b> do Emocinho feliz e do Coração, em alta resolução</li>
+      <li><span class="tag pend">2</span> Redesenhar o nome EMOCINHO em <b>vetor</b> e confirmar a licença da fonte Ever Loose</li>
+      <li><span class="tag pend">3</span> Pedir ao André as expressões que faltam: tristeza e desmotivado</li>
+      <li><span class="tag pend">4</span> Confirmar os nomes das reações e a numeração das temporadas</li>
+      <li><span class="tag pend">5</span> Conferir as cores repetidas da paleta (#FF9F1C e os dois azuis-claros)</li>
+      <li><span class="tag pend">6</span> Definir o nome e a personalidade do Coração, e quem faz a voz do Emocinho</li>
+      <li><span class="tag pend">7</span> Fazer o ensaio de fotos da Aila no cenário novo</li>
+      <li><span class="tag pend">8</span> Saber o que fazer com a frase antiga e encaixar os métodos SER e MBI</li>
     </ul></div>
   </div>
   <div class="feedback" data-fb="19"></div>
 </section>
 
-<footer class="fim">Brandbook Método Emocinho · v0.1 · protótipo para aprovação · 20/12/2026 · Base: reunião com Aila Menezes e materiais existentes (site, página de vendas e Livro 1).</footer>
+<footer class="fim">Brandbook Universo Emocinho · v0.2 · protótipo para aprovação · 20/12/2026 · Aila Menezes | Pedagoga, Psicopedagoga, Psicanalista Clínica e Massoterapeuta · Base: reunião, arquivos enviados pela Aila e materiais existentes (site, página de vendas e Livro 1).</footer>
 </main>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -923,29 +1045,29 @@ footer.fim{padding:50px 7vw;background:var(--noite);color:#93A0BC;font-size:.85r
 <script>
 // ---------- cores ----------
 const principais=[
- {n:'Azul-Noite',h:'#0E1A33',u:'Fundo do Modo Noite. Vem das capas dos livros e do site antigo.',t:'#fff'},
- {n:'Marinho Emocinho',h:'#173A70',u:'Cor do logotipo. Texto e títulos no Modo Dia.',t:'#fff'},
- {n:'Creme Camurça',h:'#FFF4F2',u:'Fundo do Modo Dia. Combina com o fundo de gravação.',t:'#173A70'},
- {n:'Rosa Emocinho',h:'#FC9B96',u:'Cor do personagem. Botões e destaques.',t:'#0E1A33'},
- {n:'Coral Coração',h:'#F26D6F',u:'Coração do logo. Palavras em destaque.',t:'#fff'},
- {n:'Dourado Capelo',h:'#F7BE1F',u:'Borla do capelo. Só em detalhes (até 5%).',t:'#0E1A33'},
- {n:'Grafite',h:'#2F2F2F',u:'Texto longo em fundo claro.',t:'#fff'},
- {n:'Branco',h:'#FFFFFF',u:'Respiro, cards e texto no Modo Noite.',t:'#173A70'}
+ {n:'Azul-Noite',h:'#0A1330',u:'Fundo do perfil e do Modo Noite. Bem fechado, quase preto.',t:'#fff'},
+ {n:'Azul Royal Escuro',h:'#2B2F8F',u:'A cortina do cenário. Fundos de destaque no Modo Noite.',t:'#fff'},
+ {n:'Azul-Marinho Jaleco',h:'#191D45',u:'O jaleco da Aila. Cards e faixas no Modo Noite.',t:'#fff'},
+ {n:'Marinho Emocinho',h:'#173A70',u:'O nome EMOCINHO no fundo claro. Títulos e texto no Modo Dia.',t:'#fff'},
+ {n:'Amarelo-Ouro',h:'#E8B04B',u:'Ícones dos destaques e faixas dos episódios. Brilho #F6D57A e âmbar #C98A2E.',t:'#0A1330'},
+ {n:'Rosa Emocinho',h:'#FC9B96',u:'A cor do personagem. Botões e palavras em destaque.',t:'#0A1330'},
+ {n:'Creme',h:'#FFF4F2',u:'Fundo do Modo Dia. Está nos tons neutros da paleta oficial.',t:'#173A70'},
+ {n:'Grafite',h:'#2F2F2F',u:'Texto longo no fundo claro. Tons neutros da paleta oficial.',t:'#fff'}
 ];
 const medidor=[
  {n:'Calma',h:'#CDE7F0',img:'emo-05'},{n:'Medo',h:'#BDE0FE',img:'emo-06'},{n:'Frustração',h:'#A8E6CF',img:'emo-04'},
  {n:'Incômodo',h:'#FFD6A5',img:'emo-01'},{n:'Raiva',h:'#FFC8A2',img:'emo-02'},{n:'Fúria',h:'#FCA39F',img:'emo-03'}
 ];
-const apoio=[
- {n:'Lilás',h:'#BFA2DB',u:'Ansiedade e imaginação. Lembra o brilho do Livro 1.'},
- {n:'Terracota',h:'#C4703F',u:'Herdada do site antigo. Só em ilustração e detalhes.',t:'#fff'},
- {n:'Azul-claro',h:'#BDE0FE',u:'Da escala. Também usado no destaque “Curso”.'},
- {n:'Verde-menta',h:'#A8E6CF',u:'Da escala. Ferramentas e “Sobre a Aila”.'}
+const paleta=[
+ {g:'Tons quentes',c:['#FFD6A5','#FFB7B2','#FFC8A2','#FCA39F']},
+ {g:'Tons frios',c:['#A8E6CF','#BDE0FE','#BDE0F9','#CDE7F0','#BFA2DB']},
+ {g:'Tons de destaque',c:['#FF6B6B','#FF9F1C','#FF9F1C','#7ED957','#3A86FF']},
+ {g:'Tons neutros',c:['#5E5E5E','#2F2F2F','#FFF4F2']}
 ];
 function rgb(h){const n=parseInt(h.slice(1),16);return `RGB ${n>>16} ${(n>>8)&255} ${n&255}`}
 const cartao=(c)=>`<div class="cor"><div class="amostra" style="background:${c.h};color:${c.t||'#173A70'};${c.h==='#FFFFFF'||c.h==='#FFF4F2'?'border-bottom:1px solid var(--linha)':''}">${c.n}</div><div class="info"><b>${c.n}</b><code data-copia="${c.h}" title="Copiar">${c.h}</code> · ${rgb(c.h)}<p class="nota" style="margin-top:6px">${c.u}</p></div></div>`;
 document.getElementById('cores-principais').innerHTML=principais.map(cartao).join('');
-document.getElementById('cores-apoio').innerHTML=apoio.map(cartao).join('');
+document.getElementById('paleta-oficial').innerHTML=paleta.map(p=>`<div class="grupo"><h4>${p.g}</h4><div class="sws">${p.c.map(c=>`<div class="sw"><i style="background:${c}"></i><code data-copia="${c}" title="Copiar">${c}</code></div>`).join('')}</div></div>`).join('');
 document.getElementById('medidor').innerHTML=medidor.map(m=>`<figure style="background:${m.h}"><img src="assets/${m.img}.png" alt=""><figcaption>${m.n}<small data-copia="${m.h}" style="cursor:pointer" title="Copiar">${m.h}</small></figcaption></figure>`).join('');
 function toast(t){const el=document.getElementById('toast');el.textContent=t;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),1600)}
 document.addEventListener('click',e=>{const c=e.target.closest('[data-copia]');if(!c)return;
